@@ -1,12 +1,12 @@
-@inherits Custom.Hybrid.Razor14
+@inherits Custom.Hybrid.RazorTyped
 @*! Simulate View Switching*@
 @{
   // todo: add to view info
-  if (CmsContext.Page.Parameters.IsNotEmpty("view1")) {
+  if (MyPage.Parameters.IsNotEmpty("view1")) {
     @Html.Partial("./View-First.cshtml")
     return;
   }
-  if (CmsContext.Page.Parameters.IsNotEmpty("view2")) {
+  if (MyPage.Parameters.IsNotEmpty("view2")) {
     @Html.Partial("./View-Second.cshtml")
     return;
   }
@@ -16,7 +16,7 @@
 @{
     // We often want to preserve current url-params
     // For the tutorial it's essential, otherwise the Tutorial doesn't know where we are
-    var urlParams = CmsContext.Page.Parameters;
+    var urlParams = MyPage.Parameters;
     var view1Parameters = urlParams.Set("view1", "whatever");
     var view2Parameters = urlParams.Set("view2", "nice");
   }
