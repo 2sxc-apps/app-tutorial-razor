@@ -1,0 +1,11 @@
+@inherits Custom.Hybrid.RazorTyped
+<hide-silent>@GetCode("/tut-sys/ImgDemoHelpers.cs").ShowCurrentSrc()</hide-silent>
+@{
+  var imgPath = App.Folder.Url + "/assets/img-resize";
+  var jellyfishUrl = imgPath + "/jellyfish-2000.jpg";
+}
+@Kit.Image.Picture(jellyfishUrl)
+@{/*!*/
+  var previewTag = Kit.Image.Img(jellyfishUrl);
+  MyModel.Code("Tutorial").SetTabContents("html-img:" + previewTag);
+/*!*/}

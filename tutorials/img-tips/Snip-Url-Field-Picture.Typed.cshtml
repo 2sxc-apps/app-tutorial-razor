@@ -1,0 +1,23 @@
+@inherits Custom.Hybrid.RazorTyped
+@{/*!*/
+  var viewCnf = MyModel.Code("Tutorial").ViewConfig;
+  var Content = AsItem(viewCnf.Content(type: "ImgDemoData", nameId: "car-oldtimer") as object);
+/*!*/}
+<div class="row">
+  <div class="col-md">
+    <p><strong>Picture from <code>Content.String("Image")</code></strong></p>
+    @* Picture from Content.String("Image") *@
+    @Kit.Image.Picture(Content.String("Image"))
+  </div>
+  <div class="col-md">
+    <p><strong>Picture from <code>Field</code> containing crop anchor and alt text</strong></p>
+    @* Picture from Field containing crop anchor and alt text *@
+    @Kit.Image.Picture(Content.Field("Image"))
+  </div>
+</div>
+@{/*!*/
+  MyModel.Code("Tutorial").SetTabContents(
+    "html-img:" + Kit.Image.Picture(Content.String("Image")),
+    "html-img:" + Kit.Image.Picture(Content.Field("Image"))
+  );
+/*!*/}

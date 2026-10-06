@@ -1,0 +1,14 @@
+@inherits Custom.Hybrid.RazorTyped
+
+@{
+  var imgUrl = App.Folder.Url + "/assets/img-resize/basic-logo.png";
+  var imgUrl2 = App.Folder.Url + "/assets/img-resize/basic-banner.png";
+  var customSettingsMax = Kit.Image.Settings(
+    height: 300,
+    width: 100,
+    resizeMode: "Max"
+  );
+}
+<img loading="lazy" src='@Link.Image(imgUrl, customSettingsMax, format: "jpg", quality: 1)'> - 
+<img loading="lazy" src='@Link.Image(imgUrl, customSettingsMax, format: "jpg", quality: 10)'> -
+<img loading="lazy" src='@Link.Image(imgUrl, customSettingsMax, format: "jpg", quality: 75)'>

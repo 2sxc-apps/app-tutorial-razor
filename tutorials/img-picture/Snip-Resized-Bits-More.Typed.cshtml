@@ -1,0 +1,16 @@
+@inherits Custom.Hybrid.RazorTyped
+<hide-silent>@GetCode("/tut-sys/ImgDemoHelpers.cs").ShowCurrentSrc()</hide-silent>
+@{
+  var imgPath = App.Folder.Url + "/assets/img-resize";
+  var picControlled = Kit.Image.Picture(imgPath + "/jellyfish-2000.jpg");
+}
+<picture>
+  @picControlled.Sources
+  @picControlled.Img.Id("some-id").Style("width: 75%").Title("Mouseover this!")
+</picture>
+@{/*!*/
+  picControlled = Kit.Image.Picture(imgPath + "/jellyfish-2000.jpg");
+  var previewString = "<picture> " + picControlled.Sources.ToString() + " " +
+  picControlled.Img.Id("some-id").Style("width: 75%").Title("Mouseover this!").ToString() + "</picture>";
+  MyModel.Code("Tutorial").SetTabContents("html-img:" + previewString);
+/*!*/}

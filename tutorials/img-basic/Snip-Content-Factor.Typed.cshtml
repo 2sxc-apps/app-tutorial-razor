@@ -1,0 +1,7 @@
+@inherits Custom.Hybrid.RazorTyped
+
+@{
+  var imgUrl = App.Folder.Url + "/assets/img-resize/basic-logo.png";
+}
+<img loading="lazy" src='@Link.Image(imgUrl, Kit.Image.Settings("Content"), factor: "1/3")'> -
+<img loading="lazy" src='@Link.Image(imgUrl, Kit.Image.Settings("Content"), factor: 0.25)'>
