@@ -1,0 +1,13 @@
+@inherits Custom.Hybrid.RazorTyped
+
+@{// Create a typed image-settings bundle with these specs
+  var imgUrl = App.Folder.Url + "/assets/img-resize/basic-logo.png";
+  var imgUrl2 = App.Folder.Url + "/assets/img-resize/basic-banner.png";
+  var customSettingsStreched = Kit.Image.Settings(
+    height: 300,
+    width: 100,
+    resizeMode: "Stretch"
+  );
+}
+<img loading="lazy" src='@Link.Image(imgUrl, customSettingsStreched)'> -
+<img loading="lazy" src='@Link.Image(imgUrl2, customSettingsStreched)'>

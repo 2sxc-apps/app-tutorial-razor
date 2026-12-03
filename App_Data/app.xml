@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<SexyContent FileVersion="07.00.00" MinimumRequiredVersion="07.04.02" ModuleVersion="21.06.00" ExportDate="2026-03-27T08:58:58.9657301+01:00">
+<SexyContent FileVersion="07.00.00" MinimumRequiredVersion="07.04.02" ModuleVersion="22.02.00" ExportDate="2026-12-03T15:35:33.9236692+01:00">
   <Header>
     <App Guid="efe3b9cf-1382-40b3-bee2-34becb5351bc" />
     <Language Default="en-us" />
@@ -5211,7 +5211,7 @@
             </Value>
           </Entity>
           <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@string-dropdown" AttributeSetName="@string-dropdown" EntityGUID="798f9c8f-6722-4180-9c1f-7f50466a873b" Json="True" KeyNumber="5935">
-            <Value Key="DropdownValues" Value=":Default - typed,dyn&#xA;strong,typed,dyn&#xA;typed,dyn,pre12&#xA;strong,typed,dyn,pre12" Type="String">
+            <Value Key="DropdownValues" Value=":Default - typed,dyn&#xA;typed&#xA;strong,typed,dyn&#xA;typed,dyn,pre12&#xA;strong,typed,dyn,pre12&#xA;strong,typed" Type="String">
               <Dimension DimensionID="141" ReadOnly="false" />
             </Value>
             <Value Key="DropdownValuesFormat" Value="value-label" Type="String">
@@ -9783,7 +9783,7 @@
       <Value Key="SupportsAjaxReload" Value="True" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Version" Value="21.07.00" Type="String">
+      <Value Key="Version" Value="21.06.00" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -18299,7 +18299,7 @@
       <Value Key="TitleForPicker" Value="razor-conditions-page - Razor Conditions and Control Flow" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="strong,typed,dyn" Type="String">
+      <Value Key="Variants" Value="strong,typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -18562,6 +18562,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -18598,7 +18601,7 @@
       <Value Key="TitleForPicker" Value="img-responsive-page - Best-Possible Image for Every Screen &amp;amp; Device" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -19317,6 +19320,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -19352,7 +19358,7 @@
       <Value Key="TitleForPicker" Value="code-context-page - Work with the Context (Page, Site, etc.)" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -21237,7 +21243,7 @@
       <Value Key="TitleForPicker" Value="razor-partial-page - Reuse Shared Templates with Html.Partial and MyModel" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="strong,typed,dyn" Type="String">
+      <Value Key="Variants" Value="strong,typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -23650,6 +23656,27 @@
       <Value Key="Intro" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IsPage" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkEmphasis" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTeaser" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTitle" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="NameId" Value="linq-basics-where" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -23660,10 +23687,19 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Sections" Value="1dcfec9d-778a-476d-a2a0-a8a00b83ed0c,d3ac43bb-1257-4877-aa73-17f8a0a759ce,ebcc55f7-630e-4873-b5bd-373ec7974b21" Type="Entity" />
+      <Value Key="ShareImage" Value="" Type="Hyperlink">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Simple Where(...) and Any()&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TitleForPicker" Value="linq-basics-where - Simple Where(...) and Any()" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Variants" Value="typed" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="XxxLogo" Value="" Type="Hyperlink">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -23827,6 +23863,27 @@
       <Value Key="Intro" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IsPage" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkEmphasis" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTeaser" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTitle" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="NameId" Value="linq-relationships-children" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -23837,10 +23894,19 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Sections" Value="36ba971d-d5ff-4a67-b59f-4c6f17cbc0e3,2c041457-227c-422f-a799-d1575e7ed4bf" Type="Entity" />
+      <Value Key="ShareImage" Value="" Type="Hyperlink">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Accessing Authors, a List inside of Books&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TitleForPicker" Value="linq-relationships-children - Accessing Authors, a List inside of Books" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Variants" Value="typed" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="XxxLogo" Value="" Type="Hyperlink">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -23977,6 +24043,27 @@
       <Value Key="Intro" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IsPage" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkEmphasis" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTeaser" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTitle" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="NameId" Value="settings-basics-local" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -23987,10 +24074,19 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Sections" Value="c73ff818-2695-40cb-bba0-07857219effb,67961d49-86cb-4926-9062-d6848f124f73" Type="Entity" />
+      <Value Key="ShareImage" Value="" Type="Hyperlink">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Get Settings from View or App&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TitleForPicker" Value="settings-basics-local - Get Settings from View or App" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Variants" Value="typed" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="XxxLogo" Value="" Type="Hyperlink">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -24315,6 +24411,27 @@
       <Value Key="Intro" Value="&lt;p&gt;The following example will tell the page that &lt;code&gt;fancybox4&lt;/code&gt; is required - which will automatically apply a lightbox to the image below. &lt;br&gt;It uses the &lt;code&gt;WebResources&lt;/code&gt; as configured in the Settings. By default, fancybox4 is already defined, but you can overide this or create your own WebResource definitions.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IsPage" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkEmphasis" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTeaser" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTitle" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="NameId" Value="code-pageservice-activate" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -24325,10 +24442,19 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Sections" Value="abf05759-ca41-415e-a706-e85135975d3b" Type="Entity" />
+      <Value Key="ShareImage" Value="" Type="Hyperlink">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Activate Feature with the Page.Activate (IPageService)&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TitleForPicker" Value="code-pageservice-activate - Activate Feature with the Page.Activate (IPageService)" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Variants" Value="typed" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="XxxLogo" Value="" Type="Hyperlink">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -24374,6 +24500,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -24408,7 +24537,7 @@
       <Value Key="TitleForPicker" Value="languages-resources - Multi-Language (i18n) Resources" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -25323,7 +25452,7 @@
       <Value Key="TitleForPicker" Value="datasources-use-csv - Data Sources Tutorial - Basic Use" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -28848,6 +28977,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -28883,7 +29015,7 @@
       <Value Key="TitleForPicker" Value="datasources-inquery-page - Use Dynamic DataSources in Visual Query" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -29601,6 +29733,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -29636,7 +29771,7 @@
       <Value Key="TitleForPicker" Value="datasources-advanced-page - Custom Dynamic DataSources - Data Relationships" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -29934,6 +30069,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -29960,13 +30098,16 @@
       </Value>
       <Value Key="RefSharedSpecs" Value="0631e838-a4a8-4ace-9ef6-989297b98fa4" Type="Entity" />
       <Value Key="Sections" Value="d0f5f9c1-15f9-46ec-9366-8533228c5b4d" Type="Entity" />
+      <Value Key="ShareImage" Value="" Type="Hyperlink">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;SQL from an App Query&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TitleForPicker" Value="data-query-sql - SQL from an App Query" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -31034,6 +31175,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -31069,7 +31213,7 @@
       <Value Key="TitleForPicker" Value="js-data-page - Use the 2sxc JS API to get Data" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -31435,6 +31579,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="&lt;p&gt;It's important to note that in &lt;strong&gt;Typed&lt;/strong&gt; mode everything is much more strict.&amp;nbsp;&lt;/p&gt;&#xA;&lt;p&gt;Since JSON itself is very flexible, you must know what the JSON will contain, to write code which is really type safe. As an alternative you can also always parse it using &lt;code&gt;System.Text.Json&lt;/code&gt;.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -31470,7 +31617,7 @@
       <Value Key="TitleForPicker" Value="json-use-page - Working with JSON Data" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -32535,6 +32682,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -32570,7 +32720,7 @@
       <Value Key="TitleForPicker" Value="js-edit-page - Use the sxc data API to create/edit/delete data" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -32642,6 +32792,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -32677,7 +32830,7 @@
       <Value Key="TitleForPicker" Value="js-metadata-page - Use the sxc data API to create metadata" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -32730,6 +32883,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -32765,7 +32921,7 @@
       <Value Key="TitleForPicker" Value="data-contenttype-page - Look at the Content-Type of something" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -32985,7 +33141,7 @@
       <Value Key="TitleForPicker" Value="data-appdata-page - Basic Example from App.Data" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="strong,typed,dyn" Type="String">
+      <Value Key="Variants" Value="strong,typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -33089,6 +33245,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -33123,7 +33282,7 @@
       <Value Key="TitleForPicker" Value="hybrid-page - Hybrid Razor - Code which Runs on Dnn and Oqtane" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -33412,6 +33571,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -33447,7 +33609,7 @@
       <Value Key="TitleForPicker" Value="data-csv-page - Example from CSV" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="strong,typed,dyn" Type="String">
+      <Value Key="Variants" Value="strong,typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -33849,7 +34011,7 @@
       <Value Key="TitleForPicker" Value="data-listdetails-coded-page - Basic List Details using Code - with separate Details-File" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="strong,typed,dyn" Type="String">
+      <Value Key="Variants" Value="strong,typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -34016,7 +34178,7 @@
       <Value Key="TitleForPicker" Value="data-listdetails-combined-page - Basic List Details using Code" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="strong,typed,dyn" Type="String">
+      <Value Key="Variants" Value="strong,typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -34937,7 +35099,7 @@
       <Value Key="TitleForPicker" Value="quickref-page - Quick Reference for all APIs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="strong,typed,dyn" Type="String">
+      <Value Key="Variants" Value="strong,typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -35093,7 +35255,7 @@
       <Value Key="TitleForPicker" Value="code-reuse-page - Use Shared C# Code" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="strong,typed,dyn" Type="String">
+      <Value Key="Variants" Value="strong,typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -35209,31 +35371,10 @@
       <Value Key="TitleForPicker" Value="block-read-all-page - Working with Block Contents" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="strong,typed,dyn" Type="String">
+      <Value Key="Variants" Value="strong,typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-    </Entity>
-    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="908119e9-7383-4550-bca5-08864f5af456" AttributeSetName="TutorialGroup" EntityGUID="00717f52-49a2-45d1-887b-c4ee3b19a972">
-      <Value Key="Accordions" Value="44617cad-cb50-407a-b8ca-6386f53dc125" Type="Entity" />
-      <Value Key="Intro" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="IntroMoreDyn" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="IntroMoreTyped" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="NameId" Value="img-page" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Title" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="TitleForPicker" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -35566,6 +35707,9 @@
       <Value Key="IntroMoreDyn" Value="&lt;h2&gt;Some notes before we start&lt;/h2&gt;&#xA;&lt;p&gt;All our code uses some general stuff explained here:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;to enable LINQ commands we always need:&lt;br&gt;&lt;code&gt;@using System.Linq&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;most of the code starts by retrieving a list of&amp;nbsp;&lt;strong&gt;Books&lt;/strong&gt;&amp;nbsp;and&amp;nbsp;&lt;strong&gt;Authors&lt;/strong&gt;. This is done using:&lt;br&gt;&lt;code&gt;App.Data[&quot;Books&quot;]&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;Since we want to use&amp;nbsp;&lt;code&gt;dynamic&lt;/code&gt;&amp;nbsp;types (which lets us write things like&amp;nbsp;&lt;code&gt;book.Name&lt;/code&gt;, we usually wrap it with:&lt;br&gt;&lt;code&gt;AsList(App.Data[&quot;Books&quot;])&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;The compiler often can't guess object types we are using, we often need to cast lists to:&lt;br&gt;&lt;code&gt;IEnumerable&amp;lt;dynamic&amp;gt;&lt;/code&gt;&lt;br&gt;The easiest way is to just run it through&amp;nbsp;&lt;code&gt;AsList(original as object)&lt;/code&gt;.&lt;br&gt;The&amp;nbsp;&lt;code&gt;as object&lt;/code&gt;&amp;nbsp;part necessary because of limitations in Razor.&lt;/li&gt;&#xA;&lt;/ul&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="&lt;h2&gt;Some notes before we start&lt;/h2&gt;&#xA;&lt;p&gt;All our code uses some general stuff explained here:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;to enable LINQ commands we always need:&lt;br&gt;&lt;code&gt;@using System.Linq&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;most of the code starts by retrieving a list of&amp;nbsp;&lt;strong&gt;Books&lt;/strong&gt;&amp;nbsp;and&amp;nbsp;&lt;strong&gt;Authors&lt;/strong&gt;. This is done using:&lt;br&gt;&lt;code&gt;App.Data.GetStream(&quot;Books&quot;)&lt;/code&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -35600,7 +35744,7 @@
       <Value Key="TitleForPicker" Value="linq-basics-page - LINQ Basics" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -35619,6 +35763,9 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -35655,7 +35802,7 @@
       <Value Key="TitleForPicker" Value="linq-relationships-page - LINQ Relationships - Children, Parents, Grandchildren, ..." Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -35674,6 +35821,9 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -35709,7 +35859,7 @@
       <Value Key="TitleForPicker" Value="settings-basics-page - Settings in 2sxc" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -35728,6 +35878,9 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -35763,7 +35916,7 @@
       <Value Key="TitleForPicker" Value="code-pageservice-page - Use PageService.Activate Features like JS/CSS" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -35782,6 +35935,9 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -35818,7 +35974,7 @@
       <Value Key="TitleForPicker" Value="languages-page - Going all Multilanguage / i18n" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -35934,6 +36090,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -35968,7 +36127,7 @@
       <Value Key="TitleForPicker" Value="datasources-use-page - Data Sources Tutorial - use in C# / Razor Code" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -36026,7 +36185,7 @@
       <Value Key="TitleForPicker" Value="datasources-dynamic-page - Dynamic DataSources Tutorial" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -36307,30 +36466,6 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-    </Entity>
-    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="908119e9-7383-4550-bca5-08864f5af456" AttributeSetName="TutorialGroup" EntityGUID="00750594-328a-43a1-8094-b892ef93579e">
-      <Value Key="Accordions" Value="f275587f-23e3-4e14-8536-7ec4f3ea088e,b26d4a76-eac7-4995-9a79-fe71ad3bd85d" Type="Entity" />
-      <Value Key="Intro" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="IntroMoreDyn" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="IntroMoreTyped" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="NameId" Value="datasources-advanced-page" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Note" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Title" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="TitleForPicker" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -36789,7 +36924,7 @@
       <Value Key="TitleForPicker" Value="code-reuse-intro-page - Reuse Code and Razor Templates" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="strong,typed,dyn" Type="String">
+      <Value Key="Variants" Value="strong,typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -37237,7 +37372,7 @@
       </Value>
     </Entity>
     <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="b98eacce-566f-42ce-ac37-3870a1b79e3e" AttributeSetName="TutorialNote" EntityGUID="2dd278b6-52ac-4b06-bf7f-493f890f09fa">
-      <Value Key="CshtmlFile" Value="/tut-sys/messages/WarnAnonymousIfFeatureIsOff.cshtml" Type="String">
+      <Value Key="CshtmlFile" Value="/tut-sys/messages/warn-anonymous-if-feature-is-off.cshtml" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Images" Value="" Type="Hyperlink" />
@@ -41204,7 +41339,7 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="InDepthImages" Value="" Type="Hyperlink" />
-      <Value Key="Intro" Value="&lt;p&gt;Learn how to create a &lt;strong&gt;minimal App Extension&lt;/strong&gt; in 2sxc by building a simple Hello World.&lt;/p&gt;&#xA;&lt;p&gt;This extension just includes a razor file showing &quot;Hello World&quot; in a Bootstrap alert-box.&lt;/p&gt;" Type="String">
+      <Value Key="Intro" Value="&lt;p&gt;Learn how to create a &lt;strong&gt;minimal App Extension&lt;/strong&gt; in 2sxc by building a simple Hello World.&lt;/p&gt;&#xA;&lt;p&gt;This extension just includes a razor file showing &quot;Hello World&quot; in a Bootstrap alert-box.&lt;/p&gt;&#xA;&lt;p&gt;The extensions sample code can also be found in this &lt;a href=&quot;https://github.com/2sxc-apps/app-extension-hello-world-razor&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;git repository&lt;/a&gt;.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
@@ -41226,6 +41361,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -46662,38 +46803,14 @@
     <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="DataPipelinePart" AttributeSetName="DataPipelinePart" EntityGUID="52ea0fb1-3520-4114-a4de-c9aba43738cb" Json="True" KeyGuid="f8fd2593-6ca7-40f9-877e-ca95a2a3760c">
       <Value Key="Description" Value="" Type="String" />
       <Value Key="Name" Value="App" Type="String" />
-      <Value Key="PartAssemblyAndType" Value="ToSic.Eav.DataSources.App, ToSic.Eav.DataSources" Type="String" />
-      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 660,&#xD;&#xA;  &quot;Left&quot;: 380&#xD;&#xA;}" Type="String" />
+      <Value Key="PartAssemblyAndType" Value="abbaaaaa-fc61-4196-8eb6-b7af23cc288a" Type="String" />
+      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 420,&#xD;&#xA;  &quot;Left&quot;: 460&#xD;&#xA;}" Type="String" />
     </Entity>
     <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="DataPipelinePart" AttributeSetName="DataPipelinePart" EntityGUID="056582ed-dbe0-41a9-847f-592cf1d5a5a7" Json="True" KeyGuid="f8fd2593-6ca7-40f9-877e-ca95a2a3760c">
       <Value Key="Description" Value="" Type="String" />
       <Value Key="Name" Value="Sort Authors" Type="String" />
-      <Value Key="PartAssemblyAndType" Value="ToSic.Eav.DataSources.ValueSort, ToSic.Eav.DataSources" Type="String" />
-      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 400,&#xD;&#xA;  &quot;Left&quot;: 580&#xD;&#xA;}" Type="String" />
-    </Entity>
-    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="DataPipelinePart" AttributeSetName="DataPipelinePart" EntityGUID="750e379e-954b-4b4a-b771-ea66a8e86534" Json="True" KeyGuid="f8fd2593-6ca7-40f9-877e-ca95a2a3760c">
-      <Value Key="Description" Value="" Type="String" />
-      <Value Key="Name" Value="Filter Books of Author" Type="String" />
-      <Value Key="PartAssemblyAndType" Value="ToSic.Eav.DataSources.RelationshipFilter, ToSic.Eav.DataSources" Type="String" />
-      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 160,&#xD;&#xA;  &quot;Left&quot;: 40&#xD;&#xA;}" Type="String" />
-    </Entity>
-    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="DataPipelinePart" AttributeSetName="DataPipelinePart" EntityGUID="84b83d4a-5b12-47c7-ad68-321252d3f247" Json="True" KeyGuid="f8fd2593-6ca7-40f9-877e-ca95a2a3760c">
-      <Value Key="Description" Value="" Type="String" />
-      <Value Key="Name" Value="Id Filter Find Author" Type="String" />
-      <Value Key="PartAssemblyAndType" Value="ToSic.Eav.DataSources.EntityIdFilter, ToSic.Eav.DataSources" Type="String" />
-      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 400,&#xD;&#xA;  &quot;Left&quot;: 320&#xD;&#xA;}" Type="String" />
-    </Entity>
-    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="DataPipelinePart" AttributeSetName="DataPipelinePart" EntityGUID="3770b915-4cec-4e61-88b2-cfb5b2394eef" Json="True" KeyGuid="f8fd2593-6ca7-40f9-877e-ca95a2a3760c">
-      <Value Key="Description" Value="" Type="String" />
-      <Value Key="Name" Value="Paging" Type="String" />
-      <Value Key="PartAssemblyAndType" Value="ToSic.Eav.DataSources.Paging, ToSic.Eav.DataSources" Type="String" />
-      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 160,&#xD;&#xA;  &quot;Left&quot;: 560&#xD;&#xA;}" Type="String" />
-    </Entity>
-    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="DataPipelinePart" AttributeSetName="DataPipelinePart" EntityGUID="4071f542-6984-41fe-b8ab-d083f3e307f9" Json="True" KeyGuid="f8fd2593-6ca7-40f9-877e-ca95a2a3760c">
-      <Value Key="Description" Value="" Type="String" />
-      <Value Key="Name" Value="Shuffle" Type="String" />
-      <Value Key="PartAssemblyAndType" Value="ToSic.Eav.DataSources.Shuffle, ToSic.Eav.DataSources" Type="String" />
-      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 160,&#xD;&#xA;  &quot;Left&quot;: 820&#xD;&#xA;}" Type="String" />
+      <Value Key="PartAssemblyAndType" Value="dbfd32a4-4978-4d74-b1e6-66570a5aeac1" Type="String" />
+      <Value Key="VisualDesignerData" Value="{&#xD;&#xA;  &quot;Top&quot;: 180,&#xD;&#xA;  &quot;Left&quot;: 640&#xD;&#xA;}" Type="String" />
     </Entity>
     <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="|Config ToSic.Eav.DataSources.ValueSort" AttributeSetName="ToSic.Eav.DataSources.ValueSort" EntityGUID="305cabbd-f297-4bc9-bb9a-d361d4520502" Json="True" KeyGuid="056582ed-dbe0-41a9-847f-592cf1d5a5a7">
       <Value Key="Attributes" Value="LastName" Type="String">
@@ -46703,78 +46820,16 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
-    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="|Config ToSic.Eav.DataSources.RelationshipFilter" AttributeSetName="ToSic.Eav.DataSources.RelationshipFilter" EntityGUID="ee58d9d2-cd71-40f8-96fd-b87296e3a204" Json="True" KeyGuid="750e379e-954b-4b4a-b771-ea66a8e86534">
-      <Value Key="AttributeOnRelationship" Value="EntityId" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Comparison" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Filter" Value="[In:Author:EntityId]" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Notes" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Relationship" Value="Authors" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Separator" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Title" Value="Find books of the current author in url" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-    </Entity>
-    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="|Config ToSic.Eav.DataSources.EntityIdFilter" AttributeSetName="ToSic.Eav.DataSources.EntityIdFilter" EntityGUID="bd5057a6-086d-4b32-9408-1966777be3c8" Json="True" KeyGuid="84b83d4a-5b12-47c7-ad68-321252d3f247">
-      <Value Key="EntityIds" Value="[Params:AuthorId]" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-    </Entity>
-    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="|Config ToSic.Eav.DataSources.Paging" AttributeSetName="ToSic.Eav.DataSources.Paging" EntityGUID="f113104f-049c-41a5-98c0-5ee5f7820b58" Json="True" KeyGuid="3770b915-4cec-4e61-88b2-cfb5b2394eef">
-      <Value Key="PageNumber" Value="[Params:CurrentAuthorPage]" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="PageSize" Value="[Params:AuthorPageResults]" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Title" Value="Paging data source" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-    </Entity>
-    <Entity TargetType="4" AssignmentObjectType="Entity" AttributeSetStaticName="38e7822b-1049-4539-bb3f-f99949b1b1d1" AttributeSetName="ToSic.Eav.DataSources.Shuffle" EntityGUID="fa95009d-0ac0-4696-b064-85dc4fff2065" Json="True" KeyGuid="4071f542-6984-41fe-b8ab-d083f3e307f9">
-      <Value Key="Take" Value="1" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-    </Entity>
     <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="DataPipeline" AttributeSetName="DataPipeline" EntityGUID="f8fd2593-6ca7-40f9-877e-ca95a2a3760c" Json="True">
-      <Value Key="AllowEdit" Value="True" Type="Boolean">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Description" Value="Get all authors and the books of the current author - used in OData" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="HiddenInQueryPicker" Value="False" Type="Boolean">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Name" Value="Authors" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Params" Value="AuthorId=[QueryString:AuthorId]&#xA;AuthorPageResults=[QueryString:AuthorPageResults]&#xA;CurrentAuthorPage=[QueryString:CurrentAuthorPage]" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="StreamsOut" Value="Default,Header,Authors,CurrentBooks,Current,AuthorsByPage,RandomAuthor" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="StreamWiring" Value="52ea0fb1-3520-4114-a4de-c9aba43738cb:Persons&gt;056582ed-dbe0-41a9-847f-592cf1d5a5a7:Default&#xD;&#xA;056582ed-dbe0-41a9-847f-592cf1d5a5a7:Default&gt;Out:Authors&#xD;&#xA;52ea0fb1-3520-4114-a4de-c9aba43738cb:Books&gt;750e379e-954b-4b4a-b771-ea66a8e86534:Default&#xD;&#xA;750e379e-954b-4b4a-b771-ea66a8e86534:Default&gt;Out:CurrentBooks&#xD;&#xA;52ea0fb1-3520-4114-a4de-c9aba43738cb:Persons&gt;84b83d4a-5b12-47c7-ad68-321252d3f247:Default&#xD;&#xA;84b83d4a-5b12-47c7-ad68-321252d3f247:Default&gt;Out:Current&#xD;&#xA;84b83d4a-5b12-47c7-ad68-321252d3f247:Default&gt;750e379e-954b-4b4a-b771-ea66a8e86534:Author&#xD;&#xA;056582ed-dbe0-41a9-847f-592cf1d5a5a7:Default&gt;3770b915-4cec-4e61-88b2-cfb5b2394eef:Default&#xD;&#xA;3770b915-4cec-4e61-88b2-cfb5b2394eef:Default&gt;Out:AuthorsByPage&#xD;&#xA;056582ed-dbe0-41a9-847f-592cf1d5a5a7:Default&gt;4071f542-6984-41fe-b8ab-d083f3e307f9:Default&#xD;&#xA;4071f542-6984-41fe-b8ab-d083f3e307f9:Default&gt;Out:RandomAuthor" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="TestParameters" Value="[Params:AuthorId]=20068&#xA;[Params:AuthorPageResults]=2&#xA;[Params:CurrentAuthorPage]=1" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="VisualDesignerData" Value="{&quot;ShowDataSourceDetails&quot;:true}" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
+      <Value Key="AllowEdit" Value="True" Type="Boolean" />
+      <Value Key="Description" Value="Get all authors and the books of the current author - used in OData" Type="String" />
+      <Value Key="HiddenInQueryPicker" Value="False" Type="Boolean" />
+      <Value Key="Name" Value="ODataAuthors" Type="String" />
+      <Value Key="Params" Value="AuthorId=[QueryString:AuthorId]&#xA;AuthorPageResults=[QueryString:AuthorPageResults]&#xA;CurrentAuthorPage=[QueryString:CurrentAuthorPage]" Type="String" />
+      <Value Key="StreamsOut" Value="Sorted,Header,Default" Type="String" />
+      <Value Key="StreamWiring" Value="52ea0fb1-3520-4114-a4de-c9aba43738cb:Persons&gt;056582ed-dbe0-41a9-847f-592cf1d5a5a7:Default&#xD;&#xA;056582ed-dbe0-41a9-847f-592cf1d5a5a7:Default&gt;Out:Sorted&#xD;&#xA;52ea0fb1-3520-4114-a4de-c9aba43738cb:Persons&gt;Out:Default" Type="String" />
+      <Value Key="TestParameters" Value="[Params:AuthorId]=20068&#xA;[Params:AuthorPageResults]=2&#xA;[Params:CurrentAuthorPage]=1" Type="String" />
+      <Value Key="VisualDesignerData" Value="{&quot;ShowDataSourceDetails&quot;:true}" Type="String" />
     </Entity>
     <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="5d80444c-6a29-4603-949a-29d977c0e459" AttributeSetName="PoetsToEdit" EntityGUID="ad4ba20a-b65b-4c67-9bc4-c3bd07ee23bf">
       <Value Key="BirthDate" Value="2021-01-01T00:00:00" Type="DateTime">
@@ -46873,114 +46928,114 @@
     </Entity>
   </Entities>
   <PortalFiles>
-    <File Id="6044" RelativePath="adam\Tutorial-Razor\FP6nrGBJZUKPRnldQOMQEQ\CsvFile\products.csv" />
-    <File Id="1530" RelativePath="adam\Tutorial-Razor\7md5eRsHbU6B0iHeIzYLCQ\Cover\image.png" />
-    <File Id="5985" RelativePath="adam\Tutorial-Razor\7md5eRsHbU6B0iHeIzYLCQ\Cover\Per Anhalter-1.jpg" />
-    <File Id="1532" RelativePath="adam\Tutorial-Razor\Tm5yNs0hAEyc6HIID4k12g\Mugshot\douglas adams.png" />
-    <File Id="1533" RelativePath="adam\Tutorial-Razor\n97Ml8Vl10mZADcbKmmBKw\Mugshot\terry.png" />
-    <File Id="1534" RelativePath="adam\Tutorial-Razor\t2CvZ6b2A0SkiQawk1wHow\Mugshot\neil.png" />
-    <File Id="1535" RelativePath="adam\Tutorial-Razor\cAcM-LSz_UelGZ5AYQdlrw\Cover\good omens.png" />
-    <File Id="1537" RelativePath="adam\Tutorial-Razor\hjdIjeCXgU2_y6gcEiJkPw\Mugshot\George.png" />
-    <File Id="1536" RelativePath="adam\Tutorial-Razor\lkSe34OoCkek0zycr6nENQ\Cover\Phishing for Phools.png" />
-    <File Id="1538" RelativePath="adam\Tutorial-Razor\_EnbtOtUMkyquoNoNkt1fA\Cover\Last Continent.png" />
-    <File Id="1539" RelativePath="adam\Tutorial-Razor\22bmCywVk0qU5fr-bOpx7A\Mugshot\ed hardy.png" />
-    <File Id="6152" RelativePath="adam\Tutorial-Razor\1eSr_DjJnk-67Zdd4-fw2Q\Image\photo-1651590814269-ccf8dee671ae.jpg" />
-    <File Id="6465" RelativePath="adam\Tutorial-Razor\DlmopQlNIU6n2TTZ5Y3xMw\ShareImage\responsive images.png" />
-    <File Id="6464" RelativePath="adam\Tutorial-Razor\uocKj_dG_EmTDPIWzXbVgw\ShareImage\Resize and crop with presets.png" />
-    <File Id="6463" RelativePath="adam\Tutorial-Razor\7A90AC5ekE2uOhc9NnFLyg\ShareImage\2sxc-quickref-razor-typed.jpg" />
-    <File Id="6462" RelativePath="adam\Tutorial-Razor\Jf3GAJJ-sUeHsSXb1YmpjA\ShareImage\Formulas Tutorials.jpg" />
-    <File Id="6445" RelativePath="adam\Tutorial-Razor\bD-gimp18Uy_6w6qxonTWw\Icon\koi-tutorial-icon.png" />
-    <File Id="6446" RelativePath="adam\Tutorial-Razor\bD-gimp18Uy_6w6qxonTWw\Logo\koi-slogan-right.png" />
-    <File Id="6458" RelativePath="adam\Tutorial-Razor\J2H3jgHRcEytsDlxo5Fj4w\Icon\turn-on.svg" />
-    <File Id="6450" RelativePath="adam\Tutorial-Razor\yrgNnhJrjkG7WWrxRC4H1Q\Icon\content-feature-logo.png" />
-    <File Id="6451" RelativePath="adam\Tutorial-Razor\aG4X4y6cvk2DCDjF4mE_rw\Icon\image-resizer.svg" />
-    <File Id="6452" RelativePath="adam\Tutorial-Razor\WQFov5nbnkGrsNbNS7KH9w\Icon\multi-language.svg" />
-    <File Id="6453" RelativePath="adam\Tutorial-Razor\P1-c9etEk0qmwbI9EikYkw\Icon\look-up-system.svg" />
-    <File Id="6454" RelativePath="adam\Tutorial-Razor\HGx_0v3EjkyCcrjOielWaA\Icon\settings-stack.svg" />
-    <File Id="6455" RelativePath="adam\Tutorial-Razor\bku-zIRfuU-Dt1oA9OrSFQ\Icon\app-icon.png" />
-    <File Id="6456" RelativePath="adam\Tutorial-Razor\bku-zIRfuU-Dt1oA9OrSFQ\LogoBanner\razor-blade-wide.png" />
-    <File Id="6457" RelativePath="adam\Tutorial-Razor\mJlEkNxj1EmUoicPPM94ew\Icon\js-api.svg" />
-    <File Id="6459" RelativePath="adam\Tutorial-Razor\7C4z9r5en0-sgeDdRQtUjg\Icon\web-api.svg" />
-    <File Id="6460" RelativePath="adam\Tutorial-Razor\Km06977dNkGr6DOe1yKAmw\Icon\toolbar.svg" />
-    <File Id="6461" RelativePath="adam\Tutorial-Razor\N9956K8ep0SNqtMU8ebXaA\Icon\formulas.svg" />
-    <File Id="6466" RelativePath="adam\Tutorial-Razor\lKCYLWAPBUSUbftAUh23FQ\ShareImage\Razor Tutorial Home v13.jpg" />
-    <File Id="6610" RelativePath="adam\Tutorial-Razor\hFBpIIzxA0GxuGubwoDV7A\ImageLightboxGrouped\rounded18-4.png" />
-    <File Id="6609" RelativePath="adam\Tutorial-Razor\hFBpIIzxA0GxuGubwoDV7A\ImageLightboxSolo\2sxc8.15.png" />
-    <File Id="6608" RelativePath="adam\Tutorial-Razor\hFBpIIzxA0GxuGubwoDV7A\ImageNoConfig\Logo_2sxc7_150x150.jpg" />
-    <File Id="6415" RelativePath="adam\Tutorial-Razor\_KYUPoF5lUWYTePmQMorvw\Note\hover-example.jpg" />
-    <File Id="6470" RelativePath="adam\Tutorial-Razor\0qGJWqrMxUGb6bb81hBdPg\Images\configure-in-visual-query1.jpg" />
-    <File Id="6469" RelativePath="adam\Tutorial-Razor\0qGJWqrMxUGb6bb81hBdPg\Images\configure-in-visual-query2.jpg" />
-    <File Id="6623" RelativePath="adam\Tutorial-Razor\1Hv4unJ2m0OAn6_YNTwSyw\InDepthImages\001 ui for editors showing the SVGs.png" />
-    <File Id="6625" RelativePath="adam\Tutorial-Razor\1Hv4unJ2m0OAn6_YNTwSyw\InDepthImages\201 app files svg source configuration.png" />
-    <File Id="6630" RelativePath="adam\Tutorial-Razor\1Hv4unJ2m0OAn6_YNTwSyw\InDepthImages\201 configure app files source.png" />
-    <File Id="6624" RelativePath="adam\Tutorial-Razor\1Hv4unJ2m0OAn6_YNTwSyw\InDepthImages\203 picker configuration.png" />
-    <File Id="6434" RelativePath="adam\Tutorial-Razor\1ZMiLMWsMUeIaS6LmO1YYg\Images\ephemeral.jpg" />
-    <File Id="6103" RelativePath="adam\Tutorial-Razor\2lw0P5Npd0et1HeG_6HZHA\Image\app-icon.png" />
-    <File Id="6440" RelativePath="adam\Tutorial-Razor\2UrOG8LZT02FZGaTu9fJug\Images\query-products-csv.png" />
-    <File Id="6626" RelativePath="adam\Tutorial-Razor\4hBGYb5iVEmVKdgUxb0pXQ\InDepthImages\101 normal view.png" />
-    <File Id="6627" RelativePath="adam\Tutorial-Razor\4hBGYb5iVEmVKdgUxb0pXQ\InDepthImages\102 with hover zoom.png" />
-    <File Id="6628" RelativePath="adam\Tutorial-Razor\4hBGYb5iVEmVKdgUxb0pXQ\InDepthImages\201 setting up source.png" />
-    <File Id="6629" RelativePath="adam\Tutorial-Razor\4hBGYb5iVEmVKdgUxb0pXQ\InDepthImages\202 app files source configuration for images.png" />
-    <File Id="6427" RelativePath="adam\Tutorial-Razor\4sK-vJoEB0KPN4JvIjieGA\Intro\query-products-csv.png" />
-    <File Id="6423" RelativePath="adam\Tutorial-Razor\5vCHQdDArke38qk5hGmItQ\Images\01-formulas-open.png" />
-    <File Id="6421" RelativePath="adam\Tutorial-Razor\5vCHQdDArke38qk5hGmItQ\Images\02-formulas-attribute.png" />
-    <File Id="6422" RelativePath="adam\Tutorial-Razor\5vCHQdDArke38qk5hGmItQ\Images\03-formulas-target.png" />
-    <File Id="6420" RelativePath="adam\Tutorial-Razor\5vCHQdDArke38qk5hGmItQ\Images\04-formulas-edit.png" />
-    <File Id="6419" RelativePath="adam\Tutorial-Razor\5vCHQdDArke38qk5hGmItQ\Images\05-formulas-run.png" />
-    <File Id="6417" RelativePath="adam\Tutorial-Razor\6cecZ_IQ30a110FfCQck1Q\Images\use-in-visual-query.jpg" />
-    <File Id="6631" RelativePath="adam\Tutorial-Razor\6K03qHSNokS7Cr-CzfZz3Q\InDepthImages\100 add source configuration.png" />
-    <File Id="6632" RelativePath="adam\Tutorial-Razor\6K03qHSNokS7Cr-CzfZz3Q\InDepthImages\201 configure font awesome.png" />
-    <File Id="6426" RelativePath="adam\Tutorial-Razor\7CIzsWWCsEeg5rLqxM6DCA\Intro\query-authors-with-books.png" />
-    <File Id="5984" RelativePath="adam\Tutorial-Razor\7md5eRsHbU6B0iHeIzYLCQ\Cover\Per Anhalter.jpg" />
-    <File Id="6582" RelativePath="adam\Tutorial-Razor\cf9X4dSmd0S6AFYly-OrDQ\Images\Snag_373cbe94.png" />
-    <File Id="6619" RelativePath="adam\Tutorial-Razor\DpLz3i0Kd0yXXzMzFaC3zQ\InDepthImages\field-settings-lightbox.png" />
-    <File Id="6620" RelativePath="adam\Tutorial-Razor\DpLz3i0Kd0yXXzMzFaC3zQ\InDepthImages\field-settings-specs.png" />
-    <File Id="6099" RelativePath="adam\Tutorial-Razor\EfPWrTxVJUO28sgaeOjq3Q\Image\app-icon.png" />
-    <File Id="6418" RelativePath="adam\Tutorial-Razor\El9vl3tjpkaPvXrldB7YXg\Images\app-data-sources.jpg" />
-    <File Id="6100" RelativePath="adam\Tutorial-Razor\G5TPkrD7q0GZE3BvTx790w\Image\app-icon.png" />
-    <File Id="6106" RelativePath="adam\Tutorial-Razor\gBWsxTcC50Gc1P3YGpIiqw\Image\image-resizer.svg" />
-    <File Id="6104" RelativePath="adam\Tutorial-Razor\GbzMxfTltESEt6hjk9i0OA\Image\app-icon.png" />
-    <File Id="6070" RelativePath="adam\Tutorial-Razor\goVDZH_kTE-SycL7kI7gog\FeatureLogo\app-icon.png" />
-    <File Id="6438" RelativePath="adam\Tutorial-Razor\HF_k5YosfUihQ6e2x91fNA\Images\sql-query-configuration.png" />
-    <File Id="6436" RelativePath="adam\Tutorial-Razor\HF_k5YosfUihQ6e2x91fNA\Images\sql-query-dnn-files.png" />
-    <File Id="6437" RelativePath="adam\Tutorial-Razor\HF_k5YosfUihQ6e2x91fNA\Images\sql-query-select-statement.png" />
-    <File Id="6618" RelativePath="adam\Tutorial-Razor\hFBpIIzxA0GxuGubwoDV7A\LibraryLightboxGallery\11.png" />
-    <File Id="6617" RelativePath="adam\Tutorial-Razor\hFBpIIzxA0GxuGubwoDV7A\LibraryLightboxGallery\12.png" />
-    <File Id="6616" RelativePath="adam\Tutorial-Razor\hFBpIIzxA0GxuGubwoDV7A\LibraryLightboxGallery\13.png" />
-    <File Id="6615" RelativePath="adam\Tutorial-Razor\hFBpIIzxA0GxuGubwoDV7A\LibraryLightboxGallery\14.png" />
-    <File Id="6614" RelativePath="adam\Tutorial-Razor\hFBpIIzxA0GxuGubwoDV7A\LibraryLightboxGallery\15.png" />
-    <File Id="6613" RelativePath="adam\Tutorial-Razor\hFBpIIzxA0GxuGubwoDV7A\LibraryLightboxGallery\16.png" />
-    <File Id="6612" RelativePath="adam\Tutorial-Razor\hFBpIIzxA0GxuGubwoDV7A\LibraryLightboxGallery\17_rounded.png" />
-    <File Id="6611" RelativePath="adam\Tutorial-Razor\hFBpIIzxA0GxuGubwoDV7A\LibraryLightboxGallery\rounded18.png" />
-    <File Id="6633" RelativePath="adam\Tutorial-Razor\I1OqkiKnA0Kla9gWGMngQQ\Intro\image.png" />
-    <File Id="6416" RelativePath="adam\Tutorial-Razor\I62N_l17HU6eCmZ5w72-pQ\Images\query-screenshot.png" />
-    <File Id="6079" RelativePath="adam\Tutorial-Razor\id7tTTgBqUKSywImugxCKA\FeatureLogo\app-icon.png" />
-    <File Id="6097" RelativePath="adam\Tutorial-Razor\j_JhYiXpkEyhEc3YNKzftA\Image\app-icon.png" />
-    <File Id="6425" RelativePath="adam\Tutorial-Razor\KjilZ0eE1kicnje7UzgnwA\Intro\ephemeral.jpg" />
-    <File Id="6430" RelativePath="adam\Tutorial-Razor\lShpNcm-VEO_MQbbB__Qhg\Images\view-switching-with-url-parameters.png" />
-    <File Id="6424" RelativePath="adam\Tutorial-Razor\lzbWQg-CsUStjix8J0gkKg\Logo\turn-on.svg" />
-    <File Id="6447" RelativePath="adam\Tutorial-Razor\mnU8m1BfZ0ipW6HSRihYng\Intro\koi-slogan-right.png" />
-    <File Id="6428" RelativePath="adam\Tutorial-Razor\mnU8m1BfZ0ipW6HSRihYng\Logo\koi.png" />
-    <File Id="6621" RelativePath="adam\Tutorial-Razor\NA0Vjn9H3Ey7GCd6kzB7ag\InDepthImages\icons csv.png" />
-    <File Id="6622" RelativePath="adam\Tutorial-Razor\NA0Vjn9H3Ey7GCd6kzB7ag\InDepthImages\icons preview and link.png" />
-    <File Id="6095" RelativePath="adam\Tutorial-Razor\oemnwEUKSUmao3JExQd75A\Image\app-icon.png" />
-    <File Id="6443" RelativePath="adam\Tutorial-Razor\PhSb4w4zoUGkxca29H40_Q\Images\Snag_aac875.png" />
-    <File Id="6468" RelativePath="adam\Tutorial-Razor\qDUZAHFvv0y84E79sFgVGw\Note\hover-example.jpg" />
-    <File Id="6435" RelativePath="adam\Tutorial-Razor\qDUZx3Fvv0y84E79sFgVGw\Note\hover-example.jpg" />
-    <File Id="6472" RelativePath="adam\Tutorial-Razor\QeEKQZHwcEe9URQWyFhtIw\Images\query-authors-with-books.png" />
-    <File Id="6101" RelativePath="adam\Tutorial-Razor\ROEcJLCX40m6vu4w0iogag\Image\app-icon.png" />
-    <File Id="6096" RelativePath="adam\Tutorial-Razor\SjaSfr5aXk2ziKpsl56oqQ\Image\app-icon.png" />
-    <File Id="6413" RelativePath="adam\Tutorial-Razor\Tm5yNs0hAEyc6HIID4k12g\Biography\douglas_adams_portrait.jpg" />
-    <File Id="6412" RelativePath="adam\Tutorial-Razor\Tm5yNs0hAEyc6HIID4k12g\Mugshot\not-panicking.jpg" />
-    <File Id="6098" RelativePath="adam\Tutorial-Razor\u2PgemEJYEaL9yM3DnOLEg\Image\app-icon.png" />
-    <File Id="6081" RelativePath="adam\Tutorial-Razor\X2VFJBl7eEKTXS4Xjd6p2w\FeatureLogo\look-up-system.svg" />
-    <File Id="6105" RelativePath="adam\Tutorial-Razor\xg6dySq8Aku2g4CY6b-OMw\Image\look-up-system.svg" />
-    <File Id="6441" RelativePath="adam\Tutorial-Razor\xvkLK5NGDEKWn5Vq2UKSSw\Images\query-authors-with-books.png" />
-    <File Id="6442" RelativePath="adam\Tutorial-Razor\Y9eBVDykHU-rTtL977Wz5w\Images\Snag_9a5db3.png" />
-    <File Id="6471" RelativePath="adam\Tutorial-Razor\-Ym2smdK80-jdIHFmOVzgQ\Images\quickref-getquery.png" />
-    <File Id="6102" RelativePath="adam\Tutorial-Razor\-YQYgfVpPUGFd3ci9FOd2g\Image\app-icon.png" />
-    <File Id="6433" RelativePath="adam\Tutorial-Razor\YuY1gok_5E-GhP7DlTHRNg\Images\Data-ViewSwitch-Query-Details.png" />
-    <File Id="6467" RelativePath="adam\Tutorial-Razor\Z-NchjrwzUW-n0H_4ZAA3w\Intro\razor-blade-wide.png" />
+    <File Id="6044" RelativePath="adam/Tutorial-Razor/FP6nrGBJZUKPRnldQOMQEQ/CsvFile/products.csv" />
+    <File Id="1530" RelativePath="adam/Tutorial-Razor/7md5eRsHbU6B0iHeIzYLCQ/Cover/image.png" />
+    <File Id="5985" RelativePath="adam/Tutorial-Razor/7md5eRsHbU6B0iHeIzYLCQ/Cover/Per Anhalter-1.jpg" />
+    <File Id="1532" RelativePath="adam/Tutorial-Razor/Tm5yNs0hAEyc6HIID4k12g/Mugshot/douglas adams.png" />
+    <File Id="1533" RelativePath="adam/Tutorial-Razor/n97Ml8Vl10mZADcbKmmBKw/Mugshot/terry.png" />
+    <File Id="1534" RelativePath="adam/Tutorial-Razor/t2CvZ6b2A0SkiQawk1wHow/Mugshot/neil.png" />
+    <File Id="1535" RelativePath="adam/Tutorial-Razor/cAcM-LSz_UelGZ5AYQdlrw/Cover/good omens.png" />
+    <File Id="1537" RelativePath="adam/Tutorial-Razor/hjdIjeCXgU2_y6gcEiJkPw/Mugshot/George.png" />
+    <File Id="1536" RelativePath="adam/Tutorial-Razor/lkSe34OoCkek0zycr6nENQ/Cover/Phishing for Phools.png" />
+    <File Id="1538" RelativePath="adam/Tutorial-Razor/_EnbtOtUMkyquoNoNkt1fA/Cover/Last Continent.png" />
+    <File Id="1539" RelativePath="adam/Tutorial-Razor/22bmCywVk0qU5fr-bOpx7A/Mugshot/ed hardy.png" />
+    <File Id="6152" RelativePath="adam/Tutorial-Razor/1eSr_DjJnk-67Zdd4-fw2Q/Image/photo-1651590814269-ccf8dee671ae.jpg" />
+    <File Id="6465" RelativePath="adam/Tutorial-Razor/DlmopQlNIU6n2TTZ5Y3xMw/ShareImage/responsive images.png" />
+    <File Id="6464" RelativePath="adam/Tutorial-Razor/uocKj_dG_EmTDPIWzXbVgw/ShareImage/Resize and crop with presets.png" />
+    <File Id="6463" RelativePath="adam/Tutorial-Razor/7A90AC5ekE2uOhc9NnFLyg/ShareImage/2sxc-quickref-razor-typed.jpg" />
+    <File Id="6462" RelativePath="adam/Tutorial-Razor/Jf3GAJJ-sUeHsSXb1YmpjA/ShareImage/Formulas Tutorials.jpg" />
+    <File Id="6445" RelativePath="adam/Tutorial-Razor/bD-gimp18Uy_6w6qxonTWw/Icon/koi-tutorial-icon.png" />
+    <File Id="6446" RelativePath="adam/Tutorial-Razor/bD-gimp18Uy_6w6qxonTWw/Logo/koi-slogan-right.png" />
+    <File Id="6458" RelativePath="adam/Tutorial-Razor/J2H3jgHRcEytsDlxo5Fj4w/Icon/turn-on.svg" />
+    <File Id="6450" RelativePath="adam/Tutorial-Razor/yrgNnhJrjkG7WWrxRC4H1Q/Icon/content-feature-logo.png" />
+    <File Id="6451" RelativePath="adam/Tutorial-Razor/aG4X4y6cvk2DCDjF4mE_rw/Icon/image-resizer.svg" />
+    <File Id="6452" RelativePath="adam/Tutorial-Razor/WQFov5nbnkGrsNbNS7KH9w/Icon/multi-language.svg" />
+    <File Id="6453" RelativePath="adam/Tutorial-Razor/P1-c9etEk0qmwbI9EikYkw/Icon/look-up-system.svg" />
+    <File Id="6454" RelativePath="adam/Tutorial-Razor/HGx_0v3EjkyCcrjOielWaA/Icon/settings-stack.svg" />
+    <File Id="6455" RelativePath="adam/Tutorial-Razor/bku-zIRfuU-Dt1oA9OrSFQ/Icon/app-icon.png" />
+    <File Id="6456" RelativePath="adam/Tutorial-Razor/bku-zIRfuU-Dt1oA9OrSFQ/LogoBanner/razor-blade-wide.png" />
+    <File Id="6457" RelativePath="adam/Tutorial-Razor/mJlEkNxj1EmUoicPPM94ew/Icon/js-api.svg" />
+    <File Id="6459" RelativePath="adam/Tutorial-Razor/7C4z9r5en0-sgeDdRQtUjg/Icon/web-api.svg" />
+    <File Id="6460" RelativePath="adam/Tutorial-Razor/Km06977dNkGr6DOe1yKAmw/Icon/toolbar.svg" />
+    <File Id="6461" RelativePath="adam/Tutorial-Razor/N9956K8ep0SNqtMU8ebXaA/Icon/formulas.svg" />
+    <File Id="6466" RelativePath="adam/Tutorial-Razor/lKCYLWAPBUSUbftAUh23FQ/ShareImage/Razor Tutorial Home v13.jpg" />
+    <File Id="6610" RelativePath="adam/Tutorial-Razor/hFBpIIzxA0GxuGubwoDV7A/ImageLightboxGrouped/rounded18-4.png" />
+    <File Id="6609" RelativePath="adam/Tutorial-Razor/hFBpIIzxA0GxuGubwoDV7A/ImageLightboxSolo/2sxc8.15.png" />
+    <File Id="6608" RelativePath="adam/Tutorial-Razor/hFBpIIzxA0GxuGubwoDV7A/ImageNoConfig/Logo_2sxc7_150x150.jpg" />
+    <File Id="6415" RelativePath="adam/Tutorial-Razor/_KYUPoF5lUWYTePmQMorvw/Note/hover-example.jpg" />
+    <File Id="6470" RelativePath="adam/Tutorial-Razor/0qGJWqrMxUGb6bb81hBdPg/Images/configure-in-visual-query1.jpg" />
+    <File Id="6469" RelativePath="adam/Tutorial-Razor/0qGJWqrMxUGb6bb81hBdPg/Images/configure-in-visual-query2.jpg" />
+    <File Id="6623" RelativePath="adam/Tutorial-Razor/1Hv4unJ2m0OAn6_YNTwSyw/InDepthImages/001 ui for editors showing the SVGs.png" />
+    <File Id="6625" RelativePath="adam/Tutorial-Razor/1Hv4unJ2m0OAn6_YNTwSyw/InDepthImages/201 app files svg source configuration.png" />
+    <File Id="6630" RelativePath="adam/Tutorial-Razor/1Hv4unJ2m0OAn6_YNTwSyw/InDepthImages/201 configure app files source.png" />
+    <File Id="6624" RelativePath="adam/Tutorial-Razor/1Hv4unJ2m0OAn6_YNTwSyw/InDepthImages/203 picker configuration.png" />
+    <File Id="6434" RelativePath="adam/Tutorial-Razor/1ZMiLMWsMUeIaS6LmO1YYg/Images/ephemeral.jpg" />
+    <File Id="6103" RelativePath="adam/Tutorial-Razor/2lw0P5Npd0et1HeG_6HZHA/Image/app-icon.png" />
+    <File Id="6440" RelativePath="adam/Tutorial-Razor/2UrOG8LZT02FZGaTu9fJug/Images/query-products-csv.png" />
+    <File Id="6626" RelativePath="adam/Tutorial-Razor/4hBGYb5iVEmVKdgUxb0pXQ/InDepthImages/101 normal view.png" />
+    <File Id="6627" RelativePath="adam/Tutorial-Razor/4hBGYb5iVEmVKdgUxb0pXQ/InDepthImages/102 with hover zoom.png" />
+    <File Id="6628" RelativePath="adam/Tutorial-Razor/4hBGYb5iVEmVKdgUxb0pXQ/InDepthImages/201 setting up source.png" />
+    <File Id="6629" RelativePath="adam/Tutorial-Razor/4hBGYb5iVEmVKdgUxb0pXQ/InDepthImages/202 app files source configuration for images.png" />
+    <File Id="6427" RelativePath="adam/Tutorial-Razor/4sK-vJoEB0KPN4JvIjieGA/Intro/query-products-csv.png" />
+    <File Id="6423" RelativePath="adam/Tutorial-Razor/5vCHQdDArke38qk5hGmItQ/Images/01-formulas-open.png" />
+    <File Id="6421" RelativePath="adam/Tutorial-Razor/5vCHQdDArke38qk5hGmItQ/Images/02-formulas-attribute.png" />
+    <File Id="6422" RelativePath="adam/Tutorial-Razor/5vCHQdDArke38qk5hGmItQ/Images/03-formulas-target.png" />
+    <File Id="6420" RelativePath="adam/Tutorial-Razor/5vCHQdDArke38qk5hGmItQ/Images/04-formulas-edit.png" />
+    <File Id="6419" RelativePath="adam/Tutorial-Razor/5vCHQdDArke38qk5hGmItQ/Images/05-formulas-run.png" />
+    <File Id="6417" RelativePath="adam/Tutorial-Razor/6cecZ_IQ30a110FfCQck1Q/Images/use-in-visual-query.jpg" />
+    <File Id="6631" RelativePath="adam/Tutorial-Razor/6K03qHSNokS7Cr-CzfZz3Q/InDepthImages/100 add source configuration.png" />
+    <File Id="6632" RelativePath="adam/Tutorial-Razor/6K03qHSNokS7Cr-CzfZz3Q/InDepthImages/201 configure font awesome.png" />
+    <File Id="6426" RelativePath="adam/Tutorial-Razor/7CIzsWWCsEeg5rLqxM6DCA/Intro/query-authors-with-books.png" />
+    <File Id="5984" RelativePath="adam/Tutorial-Razor/7md5eRsHbU6B0iHeIzYLCQ/Cover/Per Anhalter.jpg" />
+    <File Id="6582" RelativePath="adam/Tutorial-Razor/cf9X4dSmd0S6AFYly-OrDQ/Images/Snag_373cbe94.png" />
+    <File Id="6619" RelativePath="adam/Tutorial-Razor/DpLz3i0Kd0yXXzMzFaC3zQ/InDepthImages/field-settings-lightbox.png" />
+    <File Id="6620" RelativePath="adam/Tutorial-Razor/DpLz3i0Kd0yXXzMzFaC3zQ/InDepthImages/field-settings-specs.png" />
+    <File Id="6099" RelativePath="adam/Tutorial-Razor/EfPWrTxVJUO28sgaeOjq3Q/Image/app-icon.png" />
+    <File Id="6418" RelativePath="adam/Tutorial-Razor/El9vl3tjpkaPvXrldB7YXg/Images/app-data-sources.jpg" />
+    <File Id="6100" RelativePath="adam/Tutorial-Razor/G5TPkrD7q0GZE3BvTx790w/Image/app-icon.png" />
+    <File Id="6106" RelativePath="adam/Tutorial-Razor/gBWsxTcC50Gc1P3YGpIiqw/Image/image-resizer.svg" />
+    <File Id="6104" RelativePath="adam/Tutorial-Razor/GbzMxfTltESEt6hjk9i0OA/Image/app-icon.png" />
+    <File Id="6070" RelativePath="adam/Tutorial-Razor/goVDZH_kTE-SycL7kI7gog/FeatureLogo/app-icon.png" />
+    <File Id="6438" RelativePath="adam/Tutorial-Razor/HF_k5YosfUihQ6e2x91fNA/Images/sql-query-configuration.png" />
+    <File Id="6436" RelativePath="adam/Tutorial-Razor/HF_k5YosfUihQ6e2x91fNA/Images/sql-query-dnn-files.png" />
+    <File Id="6437" RelativePath="adam/Tutorial-Razor/HF_k5YosfUihQ6e2x91fNA/Images/sql-query-select-statement.png" />
+    <File Id="6618" RelativePath="adam/Tutorial-Razor/hFBpIIzxA0GxuGubwoDV7A/LibraryLightboxGallery/11.png" />
+    <File Id="6617" RelativePath="adam/Tutorial-Razor/hFBpIIzxA0GxuGubwoDV7A/LibraryLightboxGallery/12.png" />
+    <File Id="6616" RelativePath="adam/Tutorial-Razor/hFBpIIzxA0GxuGubwoDV7A/LibraryLightboxGallery/13.png" />
+    <File Id="6615" RelativePath="adam/Tutorial-Razor/hFBpIIzxA0GxuGubwoDV7A/LibraryLightboxGallery/14.png" />
+    <File Id="6614" RelativePath="adam/Tutorial-Razor/hFBpIIzxA0GxuGubwoDV7A/LibraryLightboxGallery/15.png" />
+    <File Id="6613" RelativePath="adam/Tutorial-Razor/hFBpIIzxA0GxuGubwoDV7A/LibraryLightboxGallery/16.png" />
+    <File Id="6612" RelativePath="adam/Tutorial-Razor/hFBpIIzxA0GxuGubwoDV7A/LibraryLightboxGallery/17_rounded.png" />
+    <File Id="6611" RelativePath="adam/Tutorial-Razor/hFBpIIzxA0GxuGubwoDV7A/LibraryLightboxGallery/rounded18.png" />
+    <File Id="6633" RelativePath="adam/Tutorial-Razor/I1OqkiKnA0Kla9gWGMngQQ/Intro/image.png" />
+    <File Id="6416" RelativePath="adam/Tutorial-Razor/I62N_l17HU6eCmZ5w72-pQ/Images/query-screenshot.png" />
+    <File Id="6079" RelativePath="adam/Tutorial-Razor/id7tTTgBqUKSywImugxCKA/FeatureLogo/app-icon.png" />
+    <File Id="6097" RelativePath="adam/Tutorial-Razor/j_JhYiXpkEyhEc3YNKzftA/Image/app-icon.png" />
+    <File Id="6425" RelativePath="adam/Tutorial-Razor/KjilZ0eE1kicnje7UzgnwA/Intro/ephemeral.jpg" />
+    <File Id="6430" RelativePath="adam/Tutorial-Razor/lShpNcm-VEO_MQbbB__Qhg/Images/view-switching-with-url-parameters.png" />
+    <File Id="6424" RelativePath="adam/Tutorial-Razor/lzbWQg-CsUStjix8J0gkKg/Logo/turn-on.svg" />
+    <File Id="6447" RelativePath="adam/Tutorial-Razor/mnU8m1BfZ0ipW6HSRihYng/Intro/koi-slogan-right.png" />
+    <File Id="6428" RelativePath="adam/Tutorial-Razor/mnU8m1BfZ0ipW6HSRihYng/Logo/koi.png" />
+    <File Id="6621" RelativePath="adam/Tutorial-Razor/NA0Vjn9H3Ey7GCd6kzB7ag/InDepthImages/icons csv.png" />
+    <File Id="6622" RelativePath="adam/Tutorial-Razor/NA0Vjn9H3Ey7GCd6kzB7ag/InDepthImages/icons preview and link.png" />
+    <File Id="6095" RelativePath="adam/Tutorial-Razor/oemnwEUKSUmao3JExQd75A/Image/app-icon.png" />
+    <File Id="6443" RelativePath="adam/Tutorial-Razor/PhSb4w4zoUGkxca29H40_Q/Images/Snag_aac875.png" />
+    <File Id="6468" RelativePath="adam/Tutorial-Razor/qDUZAHFvv0y84E79sFgVGw/Note/hover-example.jpg" />
+    <File Id="6435" RelativePath="adam/Tutorial-Razor/qDUZx3Fvv0y84E79sFgVGw/Note/hover-example.jpg" />
+    <File Id="6472" RelativePath="adam/Tutorial-Razor/QeEKQZHwcEe9URQWyFhtIw/Images/query-authors-with-books.png" />
+    <File Id="6101" RelativePath="adam/Tutorial-Razor/ROEcJLCX40m6vu4w0iogag/Image/app-icon.png" />
+    <File Id="6096" RelativePath="adam/Tutorial-Razor/SjaSfr5aXk2ziKpsl56oqQ/Image/app-icon.png" />
+    <File Id="6413" RelativePath="adam/Tutorial-Razor/Tm5yNs0hAEyc6HIID4k12g/Biography/douglas_adams_portrait.jpg" />
+    <File Id="6412" RelativePath="adam/Tutorial-Razor/Tm5yNs0hAEyc6HIID4k12g/Mugshot/not-panicking.jpg" />
+    <File Id="6098" RelativePath="adam/Tutorial-Razor/u2PgemEJYEaL9yM3DnOLEg/Image/app-icon.png" />
+    <File Id="6081" RelativePath="adam/Tutorial-Razor/X2VFJBl7eEKTXS4Xjd6p2w/FeatureLogo/look-up-system.svg" />
+    <File Id="6105" RelativePath="adam/Tutorial-Razor/xg6dySq8Aku2g4CY6b-OMw/Image/look-up-system.svg" />
+    <File Id="6441" RelativePath="adam/Tutorial-Razor/xvkLK5NGDEKWn5Vq2UKSSw/Images/query-authors-with-books.png" />
+    <File Id="6442" RelativePath="adam/Tutorial-Razor/Y9eBVDykHU-rTtL977Wz5w/Images/Snag_9a5db3.png" />
+    <File Id="6471" RelativePath="adam/Tutorial-Razor/-Ym2smdK80-jdIHFmOVzgQ/Images/quickref-getquery.png" />
+    <File Id="6102" RelativePath="adam/Tutorial-Razor/-YQYgfVpPUGFd3ci9FOd2g/Image/app-icon.png" />
+    <File Id="6433" RelativePath="adam/Tutorial-Razor/YuY1gok_5E-GhP7DlTHRNg/Images/Data-ViewSwitch-Query-Details.png" />
+    <File Id="6467" RelativePath="adam/Tutorial-Razor/Z-NchjrwzUW-n0H_4ZAA3w/Intro/razor-blade-wide.png" />
   </PortalFiles>
   <PortalFolders>
     <Folder Id="13466" RelativePath="adam/Tutorial-Razor/FP6nrGBJZUKPRnldQOMQEQ/CsvFile/" />

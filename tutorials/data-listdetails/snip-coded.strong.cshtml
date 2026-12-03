@@ -1,7 +1,7 @@
 @inherits Custom.Hybrid.RazorTyped
 
 @if (MyPage.Parameters.IsEmpty("id")) {
-  @Html.Partial("coded-list.strong.cshtml")
+  @Html.Partial("Coded-List.Strong.cshtml")
 } else {
-  @Html.Partial("coded-details.strong.cshtml", new { Id = MyPage.Parameters.Int("id") })
+  @Html.Partial("Coded-Details.Strong.cshtml", new { Id = MyPage.Parameters.Int("id") })
 }

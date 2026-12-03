@@ -1,0 +1,26 @@
+@inherits Custom.Hybrid.RazorTyped
+@functions {
+  string Boolmoji(bool value) { return value ? "👍🏽" : "👎🏽"; }
+  private Random generator = new Random(DateTime.Now.Second);
+
+  public int Random100() {
+    return generator.Next(0, 100);
+  }
+}
+@{
+  // Simple Hybrid (Dnn/Oqtane) Template Delegate
+  Func<string, object> BoldLi = @<li>
+    <strong>
+      @Html.Raw(item)
+    </strong>
+  </li>;
+}
+<h4>Reuse some functions inside this file</h4>
+<ul>
+  <li>Boolmoji(true) ⇒ @Boolmoji(true)</li>
+  <li>Boolmoji(false) ⇒ @Boolmoji(false)</li>
+  <li>Random number function: @Random100()</li>
+  <li>Random number function: @Random100()</li>
+  @BoldLi("this is a bold item in a list using a Template Delegate")
+  @BoldLi("another bold item in a list using a Template Delegate")
+</ul>
