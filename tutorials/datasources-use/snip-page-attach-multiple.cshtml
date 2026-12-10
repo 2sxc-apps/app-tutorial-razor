@@ -1,4 +1,4 @@
-@inherits Custom.Hybrid.Razor14
+@inherits Custom.Hybrid.RazorTyped
 @using ToSic.Razor.Blade
 @using System.Linq
 @using ToSic.Eav.DataSources
@@ -35,9 +35,9 @@
 
 <h3>List of Persons from the Merged DataSource</h3>
 <ul>
-  @foreach (var item in AsList(mergedDs)) {
+  @foreach (var item in AsItems(mergedDs)) {
     <li>
-      @item.EntityTitle (@item.EntityType)
+      @item.Title (@item.Type.Name)
     </li>
   }
 </ul>

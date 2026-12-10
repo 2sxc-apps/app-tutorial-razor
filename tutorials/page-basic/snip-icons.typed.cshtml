@@ -2,7 +2,7 @@
 <hide-silent>
 @functions {
   object SubpageLink(string label, string root, string key, string value) {
-    var parameters = CmsContext.Page.Parameters;
+    var parameters = MyPage.Parameters;
     return Kit.HtmlTags.Li().Class(parameters[key] == value ? "selected" : "")
       .Wrap(
         Kit.HtmlTags.A(label).Href(@Link.To(parameters: parameters.Set(key, value)))
@@ -28,7 +28,7 @@
 </hide-silent>
 @{
   // use url parameter to decide which icon(s) to show, and default to "set"
-  var mode = CmsContext.Page.Parameters["mode"];
+  var mode = MyPage.Parameters["mode"];
 
   // the icon we want to use for this page is this png file
   var iconUrl = App.Folder.Url + "/assets/icons/razor-blade-icon.png";

@@ -1,5 +1,11 @@
-@inherits Custom.Hybrid.Razor12
+@inherits Custom.Hybrid.RazorTyped
+@{/*!*/
+  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsStart();
+/*!*/}
 <div class="alert alert-light" 
-  @Edit.TagToolbar(Content, toolbar: new[] { "+edit", "+new"})>
+  @Kit.Toolbar.Default(MyItem).Edit().New()>
   <h3>Add two buttons </h3>
 </div>
+@{/*!*/
+  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsEnd();
+/*!*/}

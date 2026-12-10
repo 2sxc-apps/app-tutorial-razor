@@ -11,7 +11,7 @@ using System.Linq;        // this enables .Select(x => ...)
 using System.Collections.Generic;          // To use the Dictionary
 
 [AllowAnonymous]                          // all commands can be accessed without a login
-public class FormulasController : Custom.Hybrid.Api14 // see https://r.2sxc.org/CustomWebApi
+public class FormulasController : Custom.Hybrid.ApiTyped // see https://r.2sxc.org/CustomWebApi
 {
   [HttpGet]                               // [HttpGet] says we're listening to GET requests
   public object OptionsFromBackend()
@@ -28,8 +28,8 @@ public class FormulasController : Custom.Hybrid.Api14 // see https://r.2sxc.org/
   [HttpGet]                               // [HttpGet] says we're listening to GET requests
   public object Persons()
   {
-    return AsList(App.Data["Persons"])
-      .ToDictionary(x => x.EntityId.ToString(), p => p.FirstName + " " + p.LastName);
+    return AsItems(App.Data.GetStream("Persons"))
+      .ToDictionary(x => x.Id.ToString(), p => p.String("FirstName") + " " + p.String("LastName"));
   }
 }
 

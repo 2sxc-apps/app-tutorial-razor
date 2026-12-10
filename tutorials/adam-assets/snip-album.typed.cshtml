@@ -1,0 +1,18 @@
+@inherits Custom.Hybrid.RazorTyped
+@using AppCode.Data
+@{
+  var adam = App.Data.GetAll<TutAdam>().FirstOrDefault(item => item.TestId == "default");
+  var album = adam?.AlbumFolder;
+}
+
+@if (album?.Files.Any() != true) {
+  <p>The album is empty.</p>
+} else {
+  <div class="row g-3">
+    @foreach (var image in album.Files) {
+      <div class="col-6 col-md-3">
+        @Kit.Image.Img(image, width: 320, imgClass: "img-fluid rounded")
+      </div>
+    }
+  </div>
+}

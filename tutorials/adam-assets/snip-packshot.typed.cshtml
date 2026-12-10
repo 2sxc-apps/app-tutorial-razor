@@ -1,0 +1,13 @@
+@inherits Custom.Hybrid.RazorTyped
+@using AppCode.Data
+@{
+  // Use TestId instead of the numeric ID, because IDs can change after an install.
+  var adam = App.Data.GetAll<TutAdam>().FirstOrDefault(item => item.TestId == "default");
+}
+
+@if (adam?.PackshotFile == null) {
+  <p>No packshot was found.</p>
+} else {
+  <h4>@adam.Title</h4>
+  @Kit.Image.Img(adam.PackshotFile, width: 400)
+}

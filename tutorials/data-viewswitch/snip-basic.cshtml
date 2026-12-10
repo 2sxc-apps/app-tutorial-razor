@@ -1,9 +1,9 @@
-@inherits Custom.Hybrid.Razor14
+@inherits Custom.Hybrid.RazorTyped
 @*! Simulate View Switching
 *@
 @{
   // todo: add to view info
-  if (CmsContext.Page.Parameters.IsNotEmpty("Id")) {
+  if (MyPage.Parameters.IsNotEmpty("Id")) {
     @Html.Partial("./Snip-Basic-Details.Dyn.cshtml")
     return;
   }
@@ -11,10 +11,10 @@
 @* !*@
 <h4>List of main view</h4>
 <ul>
-  @foreach (var person in AsList(App.Data["Persons"])) {
+  @foreach (var person in AsItems(App.Data.GetStream("Persons"))) {
     <li>
-      <a href='@Link.To(parameters: CmsContext.Page.Parameters.Set("id", person.EntityId))'>
-        @person.FirstName @person.LastName
+      <a href='@Link.To(parameters: MyPage.Parameters.Set("id", person.Id))'>
+        @person.Get("FirstName") @person.Get("LastName")
       </a>
     </li>
   }

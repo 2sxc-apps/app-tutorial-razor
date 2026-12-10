@@ -1,9 +1,13 @@
-@inherits Custom.Hybrid.Razor12
+@inherits Custom.Hybrid.RazorTyped
+@{/*!*/
+  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsStart();
+/*!*/}
 <div class="alert alert-light" 
-  @Edit.TagToolbar(Content, toolbar: new[] 
-   { "toolbar=empty", "+edit"}
-  )>
+  @Kit.Toolbar.Empty(MyItem).Edit()>
   <h3>Use empty toolbar template and add 
     <code>edit</code>
   </h3>
 </div>
+@{/*!*/
+  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsEnd();
+/*!*/}

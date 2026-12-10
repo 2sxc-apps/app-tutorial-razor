@@ -1,8 +1,8 @@
-@inherits Custom.Hybrid.Razor14
+@inherits Custom.Hybrid.RazorTyped
 
 @{
   // Create unique DOM attribute with Module Id
-  var uniqueDomAttribute = "turn-on-example-" + CmsContext.Module.Id;
+  var uniqueDomAttribute = "turn-on-example-" + MyContext.Module.Id;
 }
 
 @* Inject attribute into DIV, to make it accessible for query *@

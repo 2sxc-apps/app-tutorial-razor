@@ -2,7 +2,7 @@
 @using ToSic.Razor.Blade
 
 @{
-  var path = App.Path + "/razorblade/tags/img/";
+  var path = App.Folder.Url + "/tutorials/razorblade-tags/img/";
   var exampleImgName = "göögle plus.png";
   var resizeParameters = "?w=100";
   var safeUrl = Tags.SafeUrl(path + exampleImgName + resizeParameters);

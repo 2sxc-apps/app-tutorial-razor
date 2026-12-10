@@ -1,7 +1,7 @@
-@inherits Custom.Hybrid.Razor14
+@inherits Custom.Hybrid.RazorTyped
 
 @{  
-  var bsCheck = CreateInstance("../../shared/Bootstrap5.cs");  
+  var bsCheck = GetCode("../../shared/Bootstrap5.cs");
   bsCheck.EnsureBootstrap5();
 }
 @*! *@

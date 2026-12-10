@@ -1,4 +1,4 @@
-@inherits Custom.Hybrid.Razor14
+@inherits Custom.Hybrid.RazorTyped
 @using System.Collections;
 @using System.Linq
 @using DotNetNuke.Entities.Modules;
@@ -10,9 +10,9 @@
 @{
   // isDev should just tell us, if we're looking at the dev-portal (while creating this demo app) or if it's running on 2sxc.org
   // where we use other zoneId and appId;
-  var isDev = CmsContext.Site.Id == 59;
-  var is2sxcTutorial = CmsContext.Site.Id == 24;
-  var portalId = isDev ? 10 : is2sxcTutorial ? 0 : CmsContext.Site.Id;
+  var isDev = MyContext.Site.Id == 59;
+  var is2sxcTutorial = MyContext.Site.Id == 24;
+  var portalId = isDev ? 10 : is2sxcTutorial ? 0 : MyContext.Site.Id;
 
   // create array with all 2sxc modules in this portal
   var allMods = GetAllModulesOfPortal(portalId);
@@ -25,14 +25,14 @@
       : App; // fallback, use this app, but not very exciting
   
   // all views in this specific app, sorted by name
-  var views = AsList(app.Data["2SexyContent-Template"]).OrderBy(t => t.Name);
+  var views = AsItems(app.Data.GetStream("2SexyContent-Template")).OrderBy(t => t.String("Name"));
 
   // get all content blocks which have templates - skip the ones without, as they have not been initialized yet
-  var contentBlocks = AsList(app.Data["2SexyContent-ContentGroup"]);
+  var contentBlocks = AsItems(app.Data.GetStream("2SexyContent-ContentGroup"));
 
   // create a map of all blocks to DNN modules
   var block2ModuleMap = contentBlocks.GroupJoin(allMods, 
-    cb => cb.EntityGuid,
+    cb => cb.Guid,
     m => Kit.Convert.ToGuid(m.ModuleSettings[SettingsCG]),
     (cb, m) => new { 
       Block = cb, 
@@ -42,12 +42,12 @@
 
   // now map all the template-IDs to the block-module map
   var template2BlockModuleMap = block2ModuleMap.GroupBy(b2m => {
-    var templates = AsList(b2m.Block.Template as object);
-    return templates.Any() ? templates.First().EntityGuid : null;
+    var templates = b2m.Block.Children("Template");
+    return templates.Any() ? templates.First().Guid : null;
   });
 
   var viewsWithBlocks = views.GroupJoin(template2BlockModuleMap,
-    v => v.EntityGuid,
+    v => v.Guid,
     bwm => bwm.Key,
     (v, bwm) => {
       var blockWithMod = bwm.SingleOrDefault();
@@ -72,7 +72,7 @@
 <h2>Views</h2>
 
 @foreach (var set in viewsWithBlocks) {
-  <h3>View @set.View.Name</h3>
+  <h3>View @set.View.String("Name")</h3>
   if (set.Blocks != null) {
     <div>
       Used in @set.Blocks.Count() blocks and @set.ModsCount modules
@@ -80,7 +80,7 @@
       <ol>
       @foreach (var blockSet in set.Blocks) {
         <li>
-          Block: @blockSet.Block.EntityGuid (@blockSet.Block.EntityId) 
+          Block: @blockSet.Block.Guid (@blockSet.Block.Id)
           in @blockSet.Modules.Count() modules: @string.Join(",", blockSet.Modules.Select(m => m.ModuleID))
         </li>
       }

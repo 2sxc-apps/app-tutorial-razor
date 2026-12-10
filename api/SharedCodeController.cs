@@ -10,13 +10,13 @@ using DotNetNuke.Web.Api;                 // [DnnModuleAuthorize] & [ValidateAnt
 
 [AllowAnonymous]                          // all commands can be accessed without a login
 [ValidateAntiForgeryToken]                // protects API from users not on your site (CSRF protection)
-public class SharedCodeController : Custom.Hybrid.Api14 // see https://r.2sxc.org/CustomWebApi
+public class SharedCodeController : Custom.Hybrid.ApiTyped // see https://r.2sxc.org/CustomWebApi
 {
   [HttpGet]
   [AllowAnonymous]
   public string Hello()
   {
-    var shared = CreateInstance("../shared/FunctionsBasic.cs");
+    var shared = GetCode("../shared/FunctionsBasic.cs");
     return shared.SayHello();
   }
 }

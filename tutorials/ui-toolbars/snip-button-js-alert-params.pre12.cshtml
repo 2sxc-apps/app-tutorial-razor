@@ -1,8 +1,13 @@
-@inherits Custom.Hybrid.Razor12
+@inherits Custom.Hybrid.RazorTyped
+@{/*!*/
+  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsStart();
+/*!*/}
+@{
+  var customJsParamsToolbar = Kit.Toolbar.Default().Code("showMsg2", parameters:"id=42",
+      ui:"title=Show%20Message");
+}
 <div class="alert alert-light" 
-  @Edit.TagToolbar(Content, toolbar: new[] { 
-  "custom&title=Show%20Message?call=showMsg2&id=42",
-})>
+  @customJsParamsToolbar.For(MyItem)>
   <h3>Just call <code>showMsg2()</code>
     and use the parameter <code>id=42</code>
   </h3>
@@ -15,3 +20,6 @@
     + context.button.command.params.id);
   }
 </script>
+@{/*!*/
+  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsEnd();
+/*!*/}

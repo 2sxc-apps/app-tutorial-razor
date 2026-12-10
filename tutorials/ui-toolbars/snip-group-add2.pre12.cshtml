@@ -1,10 +1,19 @@
-@inherits Custom.Hybrid.Razor12
+@inherits Custom.Hybrid.RazorTyped
+@{/*!*/
+  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsStart();
+/*!*/}
+@{
+  var multipleGroupsToolbar = Kit.Toolbar.Default().Group()
+    .New("BlogPost",
+      ui:"color=red&title=Blog-Post")
+    .Group()
+    .New("Category",
+      ui:"color=green&title=Category");
+}
 <div class="alert alert-light" 
-  @Edit.TagToolbar(Content, toolbar: new[] { 
-  "+group=my1",
-  "+new&group=my1&color=red&title=Blog-Post?contentType=BlogPost",
-  "+group=my2",
-  "+new&group=my2&color=green&title=Category?contentType=Category",
-})>
-  <h3>Old syntax: Add two button-groups</h3>
+  @multipleGroupsToolbar.For(MyItem)>
+  <h3>Add two button-groups</h3>
 </div>
+@{/*!*/
+  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsEnd();
+/*!*/}

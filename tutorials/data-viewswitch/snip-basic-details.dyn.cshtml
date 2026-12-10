@@ -1,4 +1,4 @@
-@inherits Custom.Hybrid.Razor14
+@inherits Custom.Hybrid.RazorTyped
 
 <h4>Details View (automically activated)</h4>
 <p>
@@ -6,15 +6,17 @@
   The image to the right shows where this configuration applied. 
 </p>
 @{
-  var urlParams = CmsContext.Page.Parameters;
+  var urlParams = MyPage.Parameters;
   var urlId = urlParams["id"];
   int id = Int32.Parse(urlId);
 
   // find the person with this Id using LINQ
-  var person = AsList(App.Data["Persons"])
-    .First(p => p.EntityId == id);
+  var person = AsItems(App.Data.GetStream("Persons"))
+    .First(p => p.Id == id);
 }
 
-<img loading="lazy" src="@person.Mugshot?w=50&h=50&mode=crop" width="50px" style="border-radius: 50%" class="float-left">
-<h3>Details of @person.FirstName @person.LastName</h3>
+@person.Picture("Mugshot", settings: "Square", width: 50, imgClass: "float-left", imgAttributes: new {
+  style = "border-radius: 50%"
+})
+<h3>Details of @person.Get("FirstName") @person.Get("LastName")</h3>
 <a href='@Link.To(parameters: urlParams.Remove("Id"))'>back to list</a>

@@ -13,7 +13,7 @@ using System.Linq;                        // this enables .First() or .Select(x 
 
 [AllowAnonymous]                          // all commands can be accessed without a login
 [ValidateAntiForgeryToken]                // protects API from users not on your site (CSRF protection)
-public class AuthorsQueryController : Custom.Hybrid.Api14 // see https://r.2sxc.org/CustomWebApi
+public class AuthorsQueryController : Custom.Hybrid.ApiTyped // see https://r.2sxc.org/CustomWebApi
 {
   [HttpGet]                               // [HttpGet] says we're listening to GET requests
   public object Get(int authorId)
@@ -23,17 +23,17 @@ public class AuthorsQueryController : Custom.Hybrid.Api14 // see https://r.2sxc.
         AuthorId = authorId
       });
     
-    var a = AsDynamic(query["Current"].First());
+    var a = AsItem(query.GetStream("Current"));
 
     return new {
-        Id = a.EntityId,
-        a.FirstName,
-        a.LastName,
-        Picture = a.Mugshot,
-        Books = AsList(query["CurrentBooks"])
+        Id = a.Id,
+        FirstName = a.String("FirstName"),
+        LastName = a.String("LastName"),
+        Picture = a.String("Mugshot"),
+        Books = AsItems(query.GetStream("CurrentBooks"))
           .Select(b => new {
-            Id = b.EntityId,
-            b.Title
+            Id = b.Id,
+            Title = b.String("Title")
           })
       };
   }

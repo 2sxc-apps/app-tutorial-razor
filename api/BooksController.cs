@@ -13,7 +13,7 @@ using ToSic.Eav.DataFormats.EavLight; // For Auto-Conversion (see below)
 
 [AllowAnonymous]                          // all commands can be accessed without a login
 [ValidateAntiForgeryToken]                // protects API from users not on your site (CSRF protection)
-public class BooksController : Custom.Hybrid.Api14 // see https://r.2sxc.org/CustomWebApi
+public class BooksController : Custom.Hybrid.ApiTyped // see https://r.2sxc.org/CustomWebApi
 {
   [HttpGet]                               // [HttpGet] says we're listening to GET requests
   public object Persons()
@@ -22,12 +22,12 @@ public class BooksController : Custom.Hybrid.Api14 // see https://r.2sxc.org/Cus
     // but the raw data is difficult to use, so we'll improve it
 
     // instead we'll create nice objects for our use
-    return AsList(App.Data["Persons"])
+    return AsItems(App.Data.GetStream("Persons"))
       .Select(p => new {
-        Id = p.EntityId,
-        p.FirstName,
-        p.LastName,
-        Picture = p.Mugshot,
+        Id = p.Id,
+        FirstName = p.String("FirstName"),
+        LastName = p.String("LastName"),
+        Picture = p.String("Mugshot"),
       });
   }
 
@@ -35,27 +35,27 @@ public class BooksController : Custom.Hybrid.Api14 // see https://r.2sxc.org/Cus
   [JsonFormatter]                           // this will auto-convert Entities to JSON
   public object PersonsAuto()
   {
-    return App.Data["Persons"];
+    return App.Data.GetStream("Persons");
   }
 
   [HttpGet]
   [JsonFormatter(Casing = Casing.Preserve)] // auto-convert but preserve casing
   public object PersonsAutoPreserveCasing()
   {
-    return App.Data["Persons"];
+    return App.Data.GetStream("Persons");
   }
   
 
   [HttpGet]
   public object Books()
   {
-    return AsList(App.Data["Books"])
+    return AsItems(App.Data.GetStream("Books"))
       .Select(b => new {
-        Id = b.EntityId,
-        b.Title,
-        b.Cover,
-        Awards = AsList(b.Awards as object)
-          .Select(a => a.EntityTitle)
+        Id = b.Id,
+        Title = b.String("Title"),
+        Cover = b.String("Cover"),
+        Awards = b.Children("Awards")
+          .Select(a => a.Title)
       });
   }
 }

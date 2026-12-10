@@ -1,8 +1,10 @@
-@inherits Custom.Hybrid.Razor12
+@inherits Custom.Hybrid.RazorTyped
+@{/*!*/
+  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsStart();
+/*!*/}
 <div class="alert alert-light" 
-  @Edit.TagToolbar(Content, toolbar: new[] { 
-  "custom&title=Show%20Message?call=showMsg1",
-})>
+  @Kit.Toolbar.Default().Code("showMsg1",ui:"title=Show%20Message")
+    .For(MyItem)>
   <h3>Just call <code>showMsg1()</code></h3>
 </div>
 @*! 2sxclint:disable:no-inline-script !*@
@@ -11,3 +13,6 @@
     alert('hello from my button!');
   }
 </script>
+@{/*!*/
+  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsEnd();
+/*!*/}

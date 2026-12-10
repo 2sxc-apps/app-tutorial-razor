@@ -1,4 +1,4 @@
-@inherits Custom.Hybrid.Razor14
+@inherits Custom.Hybrid.RazorTyped
 @*! *@
 @{#if NETCOREAPP}
   @Html.Partial("../../tut-sys/messages/MessageOqtaneDisabled.cshtml")
@@ -6,7 +6,7 @@
 @* !*@
 @{
   // get the pages
-  var pages = DotNetNuke.Entities.Tabs.TabController.GetPortalTabs(CmsContext.Site.Id, 0, true, false);
+  var pages = DotNetNuke.Entities.Tabs.TabController.GetPortalTabs(MyContext.Site.Id, 0, true, false);
   var current = DotNetNuke.Entities.Tabs.TabController.CurrentPage;
 }
 
