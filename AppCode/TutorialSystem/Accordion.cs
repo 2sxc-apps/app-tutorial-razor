@@ -62,7 +62,7 @@ namespace AppCode.TutorialSystem
             Log.Add("Found exact: " + fileName);
             return new Section(this, Kit.HtmlTags, NextName(), item: itm, fileName: fileName, variantMatch: VariantMatch.Exact);
           }
-          if (Variant == "strong" &&  CheckFile(tutorialId, "." + "Typed", out string fileNameFb)) {
+          if (Variant == "strong" &&  CheckFile(tutorialId, "." + "typed", out string fileNameFb)) {
             Log.Add("Found fallback: " + fileNameFb);
             return new Section(this, Kit.HtmlTags, NextName(), item: itm, fileName: fileNameFb, variantMatch: VariantMatch.Fallback);
           }

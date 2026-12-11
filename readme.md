@@ -46,6 +46,7 @@ Please follow the [guide](https://docs.2sxc.org/abyss/contribute/tutorials/index
 1. 2dm: Also replace helper code in query-snippets like `var viewCnf = MyModel.Code("Tutorial").ViewConfig;` with `var viewCnf = MyModel.Get<TutorialSectionEngine>().ViewConfig;`
 1. 2dm: also helper code in image-snippets like `MyModel.Code("Tutorial").SetTabContents(...)` is now `MyModel.Get<TutorialSectionEngine>().SetTabContents(...)`
 1. 2dm: Drop all `MyModel.Code(...)` usages
+1. 2dm: Improve snippet-selection, use lower case `typed` for linux compatibility
 
 ### TODO: big gap @2rb - fix
 
