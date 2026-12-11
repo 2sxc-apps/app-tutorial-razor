@@ -48,6 +48,7 @@ Please follow the [guide](https://docs.2sxc.org/abyss/contribute/tutorials/index
 1. 2dm: Drop all `MyModel.Code(...)` usages
 1. 2dm: Improve snippet-selection, use lower case `typed` for linux compatibility
 1. 2dm: Drop `GetCode(...)` samples for Bootstrap5
+1. 2dm: Improve hiding some comments in the output for code in AppCode
 
 ### TODO: big gap @2rb - fix
 

@@ -34,8 +34,10 @@ namespace AppCode.TutorialSystem.Source
       // hide things between @*! and !*@ - usually used for hiding parts of code
       source = ProcessHideSilent(source, "@\\*!", "!\\*@");
       // hide things between @{/*! and !*/} - usually used for hiding parts of code
-      // Usually @{/*!*/ ... /*!*/}
+      // Razor usually @{/*!*/ ... /*!*/}
       source = ProcessHideSilent(source, @"@{/\*!", @"!\*/}"); 
+      // C# Code in AppCode usually without the "@" - this must happen after the razor cleanup
+      source = ProcessHideSilent(source, @"/\*!", @"!\*/"); 
 
       // Remove all @Sys... lines - any whitespace followed by @Sys. till the end of the line
       var patternSysLines = @"^\s*@Sys\.[A-Z].*?$";

@@ -1,8 +1,8 @@
 using ToSic.Razor.Blade;
-
-/*! */
-// NOTE: This is used both in the tutorials and the shared setup/system
-/*!*/
+/*!
+  NOTE: This is used both in the tutorials and the shared setup/system
+  Note 2: These notes will not be shown in the output because of the "!" in the comment start/end.
+!*/
 namespace AppCode.Shared
 {
   public class Bootstrap5 : Custom.Hybrid.CodeTyped
