@@ -50,6 +50,7 @@ Please follow the [guide](https://docs.2sxc.org/abyss/contribute/tutorials/index
 1. 2dm: Drop `GetCode(...)` samples for Bootstrap5
 1. 2dm: Improve hiding some comments in the output for code in AppCode
 1. 2dm: Drop GetCode() for `RazorBladeVersion` service
+1. 2dm: Drop GetCode() for `ImgDemoHelpers` service
 
 ### TODO: big gap @2rb - fix
 
