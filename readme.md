@@ -54,6 +54,7 @@ Please follow the [guide](https://docs.2sxc.org/abyss/contribute/tutorials/index
 1. 2dm: Drop some samples which differentiated between typed/strong, but are now the same
 1. 2dm: Drop GetCode for TestHelpers
 1. 2dm: Change all references to shared files to use the AppCode
+1. 2dm: Add `BuildProps` to avoid temporary `obj` build issues when working on the network
 
 ### TODO: big gap @2rb - fix
 
