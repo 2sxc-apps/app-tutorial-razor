@@ -11,8 +11,8 @@ You'll find a live, running copy of this tutorial on <https://go.2sxc.org/tut>.
 
 You can also download the latest copy of this App directly from the [releases](./releases) and install it in a DNN with 2sxc, to play around with the code yourself.
 
-| Aspect              | Status | Comments or Version |
-| ------------------- | :----: | ------------------- |
+| Aspect              | Status | Comments or Version                                                           |
+| ------------------- | :----: | -------------------                                                           |
 | 2sxc                | ✅     | requires 2sxc v21.00 as it demos the latest features                          |
 | Dnn                 | ✅     | For v9.11.02+                                                                 |
 | Oqtane              | ✅     | Requires v10.00+                                                              |
