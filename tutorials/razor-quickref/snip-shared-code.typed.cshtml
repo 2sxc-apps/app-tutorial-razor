@@ -1,8 +1,8 @@
 @inherits Custom.Hybrid.RazorTyped
-
+@using AppCode.Helpers
 @{
   // helper library to say hello & create QR codes
-  var qrLib = GetCode("../../shared/SharedFunctions.cs");
+  var qrLib = GetService<QrHelper>();
 }
 <h4>Call some Code in External CSharp Files</h4>
 <ol>
