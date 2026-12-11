@@ -1,7 +1,7 @@
 @inherits Custom.Hybrid.RazorTyped
-
+@using AppCode
 @{
-  var rzr = GetCode("RazorbladeVersion.cs");
+  var rzr = GetService<AppCode.TutorialSystem.RazorBladeVersion>();
   var version = rzr.VersionDouble();
 }
 <div class="alert alert-primary" role="alert">
