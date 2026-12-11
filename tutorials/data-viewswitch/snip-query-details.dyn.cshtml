@@ -8,7 +8,8 @@
   // find the person with this Id using LINQ
   var Content = AsList(App.Data["Persons"])
     .First(p => p.EntityId == id); *@
-  var viewCnf = MyModel.Code("Tutorial").ViewConfig;
+  @using AppCode.TutorialSystem.Sections
+  var viewCnf = MyModel.Get<TutorialSectionEngine>().ViewConfig;
   var content = AsItem(viewCnf.Content(query: "Data-ViewSwitch-Query-Details") as object);
 }
 @* !*@

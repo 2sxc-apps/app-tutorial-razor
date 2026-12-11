@@ -1,7 +1,8 @@
 @inherits Custom.Hybrid.RazorTyped
 @using ToSic.Razor.Blade
 @{/*!*/
-  var viewCnf = MyModel.Code("Tutorial").ViewConfig;
+  @using AppCode.TutorialSystem.Sections
+  var viewCnf = MyModel.Get<TutorialSectionEngine>().ViewConfig;
   var MyData = viewCnf.Query(query: "AuthorsWithBooks") as ToSic.Eav.DataSource.IDataSource;
 /*!*/}
 @* Make sure anonymous users have the 2sxc JS API *@

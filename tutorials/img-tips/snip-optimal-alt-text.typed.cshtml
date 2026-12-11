@@ -2,7 +2,8 @@
 @using ToSic.Razor.Blade
 @{/*!*/
   // 2sxclint:disable:info-use-of-imgAltFallback
-  var viewCnf = MyModel.Code("Tutorial").ViewConfig;
+  @using AppCode.TutorialSystem.Sections
+  var viewCnf = MyModel.Get<TutorialSectionEngine>().ViewConfig;
   var Content = AsItem(viewCnf.Content(type: "ImgDemoData", nameId: "car-oldtimer") as object);
 /*!*/}
 @{

@@ -1,7 +1,8 @@
 @inherits Custom.Hybrid.RazorTyped
 @using AppCode.Data
 @{/*! */
-  var viewCnf = MyModel.Code("Tutorial").ViewConfig;
+  @using AppCode.TutorialSystem.Sections
+  var viewCnf = MyModel.Get<TutorialSectionEngine>().ViewConfig;
   var MyItem = AsItem(viewCnf.Content(query: "QuickRef-Persons-Selected") as object);
 /*!*/}
 <h4>Douglas Adams, the current item (MyItem)</h4>

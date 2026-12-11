@@ -2,7 +2,8 @@
 @using ToSic.Razor.Blade
 @using System.Linq
 @{/*!*/
-  var viewCnf = MyModel.Code("Tutorial").ViewConfig;
+  @using AppCode.TutorialSystem.Sections
+  var viewCnf = MyModel.Get<TutorialSectionEngine>().ViewConfig;
   viewCnf.Query("SqlTop10Files" + MyContext.Platform.Name);
 /*!*/}
 @{
@@ -14,9 +15,10 @@
   var files = AsItems(query);
 }
 <ol>
-  @foreach (var file in files) {
-  <li>
-    @file.Get("Name")
-  </li>
-}
+  @foreach (var file in files)
+  {
+    <li>
+      @file.Get("Name")
+    </li>
+  }
 </ol>

@@ -3,7 +3,8 @@
 @using System.Linq
 @using AppCode.Data
 @{/*!*/
-  var viewCnf = MyModel.Code("Tutorial").ViewConfig;
+  @using AppCode.TutorialSystem.Sections
+  var viewCnf = MyModel.Get<TutorialSectionEngine>().ViewConfig;
   viewCnf.Query("GetQueryDemoAuthorsSorted");
 /*!*/}
 @{

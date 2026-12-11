@@ -1,6 +1,7 @@
 @inherits Custom.Hybrid.RazorTyped
 @{/*!*/
-  var viewCnf = MyModel.Code("Tutorial").ViewConfig;
+  @using AppCode.TutorialSystem.Sections
+  var viewCnf = MyModel.Get<TutorialSectionEngine>().ViewConfig;
   var MyData = viewCnf.Query(query: "QuickRef-Persons-Selected") as ToSic.Eav.DataSource.IDataSource;
 /*!*/}
 @{

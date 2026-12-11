@@ -43,6 +43,7 @@ Please follow the [guide](https://docs.2sxc.org/abyss/contribute/tutorials/index
 
 1. 2dm: Minor improve readability of `Accordion Sections.cshtml`
 1. 2dm: Replace helper code in toolbar-snippets to be properly typed - like `MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsEnd();` is now `MyModel.Get<AppCode.Tutorial.Sys>().ToolbarHelpers.AutoShowAllToolbarsEnd();`
+1. 2dm: Also replace helper code in query-snippets like `var viewCnf = MyModel.Code("Tutorial").ViewConfig;` with `var viewCnf = MyModel.Get<TutorialSectionEngine>().ViewConfig;`
 
 ### TODO: big gap @2rb - fix
 

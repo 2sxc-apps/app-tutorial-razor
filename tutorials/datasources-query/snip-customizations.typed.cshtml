@@ -3,7 +3,8 @@
 @using System.Linq
 @using ToSic.Eav.DataSources
 @{/*!*/
-  var viewCnf = MyModel.Code("Tutorial").ViewConfig;
+  @using AppCode.TutorialSystem.Sections
+  var viewCnf = MyModel.Get<TutorialSectionEngine>().ViewConfig;
   var Data = viewCnf.Query(query: "CustomDataSourceCustomized") as ToSic.Eav.DataSource.IDataSource;
 /*!*/}
 

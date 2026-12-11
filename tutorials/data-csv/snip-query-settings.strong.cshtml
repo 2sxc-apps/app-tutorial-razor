@@ -3,7 +3,8 @@
 @using ToSic.Razor.Blade
 @using System.Linq
 @{/*!*/
-  var viewCnf = MyModel.Code("Tutorial").ViewConfig;
+  @using AppCode.TutorialSystem.Sections
+  var viewCnf = MyModel.Get<TutorialSectionEngine>().ViewConfig;
   viewCnf.Query("ProductsFromCSV");
 /*!*/}
 @{
