@@ -1,4 +1,5 @@
 @inherits Custom.Hybrid.RazorTyped
+@using AppCode.Tut.RazorReuse
 @*!
 2sxclint:disable:avoid-dynamic
 !*@
@@ -13,7 +14,7 @@
 </hide-silent>
 @{
   // helper library which will return object
-  var lib = GetCode("./ReturnObjects.cs");
+  var lib = GetService<ReturnObjects>();
 }
 <h4>Working with anonymous objects</h4>
 <p>
@@ -24,7 +25,8 @@
 </p>
 @{
   // Various ways to (try) to get values from an anonymous object
-  var anon = lib.GetAnonymous();
+  // You should not do this, it's only to demo the problems with `dynamic`
+  dynamic anon = lib.GetAnonymous();
   var anonDyn = anon as dynamic;
   var aTypedDyn = AsTyped(anon);
   var aTyped = AsTyped(anon as object);
