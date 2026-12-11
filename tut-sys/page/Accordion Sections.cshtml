@@ -1,14 +1,13 @@
 @inherits AppCode.Razor.AppRazor<SectionBlockModel>
-@using ToSic.Razor.Blade
 @using AppCode.Data
-@using AppCode.Razor
 @using AppCode.TutorialSystem
 @using AppCode.TutorialSystem.Razor
 @using AppCode.TutorialSystem.Sections
 @using AppCode.Tutorial
 
 <!-- Accordion Sections / Drawers -->
-@foreach (Section acs in Model.Accordion.Sections(Path)) {
+@foreach (Section acs in Model.Accordion.Sections(Path))
+{
   TutorialSnippet item = acs.Item;
 
   var runCode = item.IsEmpty("Formula");
@@ -16,34 +15,41 @@
     ? acs.CodeFile
     : Constants.IgnoreSourceFile;
 
-  if (codeFile != null)
+  @* Early Exit case 1: No code and not system admin, just skip silently but add comment to source *@
+  if (codeFile == null && !MyUser.IsSystemAdmin)
   {
-    var snip = Sys.SourceCode.SnipFromItem(item: item, codeFile: codeFile, variant: Model.Accordion.Variant);
-    var data = new {
-      item,
-      SnippetSection = snip,
-      Tutorial = snip,
-      // Dm = "test",
-      Sys = Model.Sys
-    };
-
-    <!-- code file -->
-    @acs.Start()
-      @snip.SnipStart()
-        if (runCode) {
-          @Html.Partial("./Accordion Sections.Part Show Snippet.cshtml", new { CodeFile = "../.." + codeFile, Data = data })
-        }
-      @snip.SnipEnd()
-    @acs.End()
-    <!-- /code file -->
+    <!-- this section "@acs.TutorialId" does not exist -->
+    continue;
   }
-  else if (MyUser.IsSystemAdmin)
+
+  @* Early Exit case 2: no code and system admin, show button to add code *@
+  if (codeFile == null && MyUser.IsSystemAdmin)
   {
     <div @Kit.Toolbar.Empty(item).Edit().New()>
       SysUserOnly: This section doesn't exist: <strong>@acs.TutorialId</strong> in <em>@Model.Accordion.Variant</em>
     </div>
-  } else {
-    <!-- this section "@acs.TutorialId" does not exist -->
+    continue;
   }
+
+  @* Default case, we have code to render *@
+  var snip = Sys.SourceCode.SnipFromItem(item: item, codeFile: codeFile, variant: Model.Accordion.Variant);
+  var data = new {
+    item,
+    SnippetSection = snip,
+    Tutorial = snip,
+    // Dm = "test",
+    Sys = Model.Sys
+  };
+
+  <!-- code file -->
+  @acs.Start()
+    @snip.SnipStart()
+      if (runCode)
+      {
+        @Html.Partial("./Accordion Sections.Part Show Snippet.cshtml", new { CodeFile = "../.." + codeFile, Data = data })
+      }
+    @snip.SnipEnd()
+  @acs.End()
+  <!-- /code file -->
 }
 <!-- /Sections -->

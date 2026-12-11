@@ -39,6 +39,12 @@ Please follow the [guide](https://docs.2sxc.org/abyss/contribute/tutorials/index
 
 ## History
 
+### 2026-12-11
+
+1. 2dm: Minor improve readability of `Accordion Sections.cshtml`
+
+### TODO: big gap @2rb - fix
+
 ### 2026-10-30
 
 1. 2rb: Clarify that Bootstrap 3 and Bootstrap 4 snippets are retained tutorial content, while Bootstrap 5 is the only maintained app target
