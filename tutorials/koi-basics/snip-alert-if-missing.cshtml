@@ -1,7 +1,8 @@
 @inherits Custom.Hybrid.RazorTyped
-
-@{  
-  var bsCheck = GetCode("../../shared/Bootstrap5.cs");
+@using AppCode
+@{
+  // Get the service which contains the code
+  var bsCheck = GetService<AppCode.Shared.Bootstrap5>();
   bsCheck.EnsureBootstrap5();
 }
 @bsCheck.WarnAboutMissingOrUnknownBootstrap()

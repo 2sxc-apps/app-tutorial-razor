@@ -7,12 +7,10 @@
   Kit.Page.SetTitle(title + " - 2sxc Razor Tutorials for Dnn / Oqtane");
 
   // Initialized shared assets on every page
-  var bsCheck = GetCode("../../Shared/Bootstrap5.cs");
-  bsCheck.EnsureBootstrap5();
+  GetService<AppCode.Shared.Bootstrap5>().EnsureBootstrap5();
 
   var hdHlp = new HeaderHelpers();
 }
-
 @hdHlp.AddMainLogo(App, "app-icon.png", "https://2sxc.org/dnn-tutorials/en/razor")
 <h1 class="col-auto p-0" @Kit.Toolbar.Default()>
   @title
