@@ -5243,7 +5243,7 @@
             </Value>
           </Entity>
           <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@string-dropdown" AttributeSetName="@string-dropdown" EntityGUID="798f9c8f-6722-4180-9c1f-7f50466a873b" Json="True" KeyNumber="5935">
-            <Value Key="DropdownValues" Value=":Default - typed,dyn&#xA;typed&#xA;strong,typed,dyn&#xA;typed,dyn,pre12&#xA;strong,typed,dyn,pre12&#xA;strong,typed" Type="String">
+            <Value Key="DropdownValues" Value=":Default - typed,dyn&#xA;typed&#xA;strong,typed,dyn&#xA;strong,typed" Type="String">
               <Dimension DimensionID="141" ReadOnly="false" />
             </Value>
             <Value Key="DropdownValuesFormat" Value="value-label" Type="String">
@@ -27299,7 +27299,7 @@
       <Value Key="TitleForPicker" Value="ui-toolbars-default - Basic Toolbars Without Special Configuration" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="typed,dyn,pre12" Type="String">
+      <Value Key="Variants" Value="typed,dyn" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -27475,7 +27475,7 @@
       <Value Key="TitleForPicker" Value="ui-toolbars-advanced-js - Use cms.run() to call Toolbar Commands from JS-Events" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="dyn,pre12" Type="String">
+      <Value Key="Variants" Value="dyn" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>

@@ -43,13 +43,6 @@ namespace AppCode.TutorialSystem
                     label = "Switch to Dynamic (Razor14 or below)";
                   }
                   break;
-                case Variants.VariantPre12:
-                  if (variantIsSelected) {
-                    label = "Selected: Pre Razor12";
-                  } else {
-                    label = "Switch to Pre Razor12";
-                  }
-                  break;
               }
               return new VariantButtons { Id = variant, Classes = classes, Link = href, Label = label };
             })
