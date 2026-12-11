@@ -1,14 +1,11 @@
 @inherits Custom.Hybrid.RazorTyped
-@*!
-2sxclint:disable:avoid-dynamic
-!*@
 <hide-silent>
+@* 2sxclint:disable:avoid-dynamic *@
+@using AppCode.Tutorial
 @functions {
   // Special accessors to shared code - required this setup so we can pass Func<...> to TryGet
-  private dynamic TestHelpers { get { return  _testHelpers ?? (_testHelpers = GetCode("/tut-sys/TestHelpers.cs")); }}
-  private object _testHelpers;
-
-  public object TryGet(Func<object> func) { return TestHelpers.TryGet(func); }
+  public object TryGet(Func<object> func) { return (_testHelpers ??= GetService<TestHelpers>()).TryGet(func); }
+  private TestHelpers _testHelpers;
 }  
 </hide-silent>
 @{

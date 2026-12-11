@@ -52,6 +52,7 @@ Please follow the [guide](https://docs.2sxc.org/abyss/contribute/tutorials/index
 1. 2dm: Drop GetCode() for `RazorBladeVersion` service
 1. 2dm: Drop GetCode() for `ImgDemoHelpers` service
 1. 2dm: Drop some samples which differentiated between typed/strong, but are now the same
+1. 2dm: Drop GetCode for TestHelpers
 
 ### TODO: big gap @2rb - fix
 
