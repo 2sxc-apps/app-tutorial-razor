@@ -12,7 +12,7 @@
 @{
   // Invisible code, simulate view switching
   if (MyPage.Parameters.IsNotEmpty("Id")) {
-    @Html.Partial("./Snip-Query-Details.Dyn.cshtml", new { Tutorial = MyModel.Code("Tutorial") })
+    @Html.Partial("./Snip-Query-Details.Dyn.cshtml", new { Tutorial = MyModel.Get<TutorialSectionEngine>() })
     return;
   }
 }
