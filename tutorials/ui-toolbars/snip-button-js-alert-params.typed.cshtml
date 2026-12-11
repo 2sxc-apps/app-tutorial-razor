@@ -1,6 +1,7 @@
 @inherits Custom.Hybrid.RazorTyped
 @{/*!*/
-  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsStart();
+  @using AppCode
+  MyModel.Get<AppCode.Tutorial.Sys>().ToolbarHelpers.AutoShowAllToolbarsStart();
 /*!*/}
 @{
   var customJsParamsToolbar = Kit.Toolbar.Default().Code("showMsg2", parameters:"id=42", 
@@ -21,5 +22,5 @@
   }
 </script>
 @{/*!*/
-  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsEnd();
+  MyModel.Get<AppCode.Tutorial.Sys>().ToolbarHelpers.AutoShowAllToolbarsEnd();
 /*!*/}

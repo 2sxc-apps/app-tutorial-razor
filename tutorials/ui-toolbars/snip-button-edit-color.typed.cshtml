@@ -1,6 +1,7 @@
 @inherits Custom.Hybrid.RazorTyped
 @{/*!*/
-  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsStart();
+  @using AppCode
+  MyModel.Get<AppCode.Tutorial.Sys>().ToolbarHelpers.AutoShowAllToolbarsStart();
 /*!*/}
 <div class="alert alert-light" 
   @Kit.Toolbar.Default().Edit("-").Edit(tweak: b=>b.Color("red"))
@@ -8,5 +9,5 @@
   <h3>Edit button is now red</h3>
 </div>
 @{/*!*/
-  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsEnd();
+  MyModel.Get<AppCode.Tutorial.Sys>().ToolbarHelpers.AutoShowAllToolbarsEnd();
 /*!*/}

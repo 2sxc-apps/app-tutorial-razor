@@ -1,7 +1,8 @@
 @inherits Custom.Hybrid.RazorTyped
 @{/*!*/
   // 2sxclint:disable:toolbars-should-not-use-filter - TODO: @2dm - change this in typed when bug is fixed
-  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsStart();
+  @using AppCode
+  MyModel.Get<AppCode.Tutorial.Sys>().ToolbarHelpers.AutoShowAllToolbarsStart();
 /*!*/}
 @{
   var firstThreeAuthorIds = AsItems(App.Data.GetStream("Persons"))
@@ -34,5 +35,5 @@
   </h3>
 </div>
 @{/*!*/
-  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsEnd();
+  MyModel.Get<AppCode.Tutorial.Sys>().ToolbarHelpers.AutoShowAllToolbarsEnd();
 /*!*/}

@@ -1,6 +1,7 @@
 @inherits Custom.Hybrid.RazorTyped
 @{/*!*/
-  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsStart();
+  @using AppCode
+  MyModel.Get<AppCode.Tutorial.Sys>().ToolbarHelpers.AutoShowAllToolbarsStart();
 /*!*/}
 @{
   // icon from https://fonts.google.com/icons?icon.query=func
@@ -29,5 +30,5 @@
   };
 }
 @{/*!*/
-  MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsEnd();
+  MyModel.Get<AppCode.Tutorial.Sys>().ToolbarHelpers.AutoShowAllToolbarsEnd();
 /*!*/}
