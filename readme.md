@@ -41,9 +41,7 @@ Please follow the [guide](https://docs.2sxc.org/abyss/contribute/tutorials/index
 
 ### 2026-12-11
 
-1. 2rb: Remove the obsolete `pre12` tutorial variant after confirming that its 23 toolbar snippets had become duplicates of the `typed` snippets
-    1. Remove the two related Pre-12 compatibility messages
-    1. Remove `pre12` from the variant selector, app metadata, and tutorial configuration so no dead links or empty variant remain
+1. 2rb: Remove obsolete `pre12` toolbar tutorial variants, messages, and configuration
 1. 2dm: Minor improve readability of `Accordion Sections.cshtml`
 1. 2dm: Replace helper code in toolbar-snippets to be properly typed - like `MyModel.Code("Sys").ToolbarHelpers.AutoShowAllToolbarsEnd();` is now `MyModel.Get<AppCode.Tutorial.Sys>().ToolbarHelpers.AutoShowAllToolbarsEnd();`
 1. 2dm: Also replace helper code in query-snippets like `var viewCnf = MyModel.Code("Tutorial").ViewConfig;` with `var viewCnf = MyModel.Get<TutorialSectionEngine>().ViewConfig;`
@@ -65,17 +63,11 @@ Please follow the [guide](https://docs.2sxc.org/abyss/contribute/tutorials/index
 
 ### 2026-12-10
 
-1. 2rb: Migrate the remaining legacy Razor and Web API base classes to the typed APIs
-    1. Update API controllers and examples across ADAM, block inspection, data, hybrid, Koi, RazorBlade, turnOn, toolbar, and Web API tutorials
-    1. Add the generated `TutAdam` model and typed ADAM album and packshot samples
-    1. Update the app metadata and supporting toolbar infrastructure for the migrated samples
+1. 2rb: Migrate the remaining legacy Razor and WebApi base classes and samples to typed APIs
 
 ### 2026-12-03
 
-1. 2rb: Migrate the Razor tutorial collection to typed APIs
-    1. Convert or rename the maintained snippets to the `.typed.cshtml` convention
-    1. Remove obsolete dynamic duplicates where the typed tutorial replaces them
-    1. Update tutorial selection, source display, tab infrastructure, metadata, and system-file casing for the new variant structure
+1. 2rb: Migrate Razor tutorials to typed APIs and remove obsolete dynamic duplicates
 
 ### 2026-10-30
 
