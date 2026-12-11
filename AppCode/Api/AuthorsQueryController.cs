@@ -11,9 +11,11 @@ using System.Linq;                        // this enables .First() or .Select(x 
 
 // Tutorial note: This is used in the WebApi demos for Querying App Data
 
+namespace AppCode.Api
+{
 [AllowAnonymous]                          // all commands can be accessed without a login
 [ValidateAntiForgeryToken]                // protects API from users not on your site (CSRF protection)
-public class AuthorsQueryController : Custom.Hybrid.ApiTyped // see https://r.2sxc.org/CustomWebApi
+public class AuthorsQueryController : ControllerBase // see https://r.2sxc.org/CustomWebApi
 {
   [HttpGet]                               // [HttpGet] says we're listening to GET requests
   public object Get(int authorId)
@@ -38,6 +40,7 @@ public class AuthorsQueryController : Custom.Hybrid.ApiTyped // see https://r.2s
       };
   }
 
+}
 }
 
 // The next line is for 2sxc-internal quality checks, you can ignore this

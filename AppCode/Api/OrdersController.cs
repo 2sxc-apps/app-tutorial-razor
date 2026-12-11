@@ -9,8 +9,10 @@ using DotNetNuke.Web.Api;                 // [DnnModuleAuthorize] & [ValidateAnt
 #endif
 using System.Collections.Generic;
 
+namespace AppCode.Api
+{
 [AllowAnonymous]                          // all commands can be accessed without a login
-public class OrdersController : Custom.Hybrid.ApiTyped // see https://r.2sxc.org/CustomWebApi
+public class OrdersController : ControllerBase // see https://r.2sxc.org/CustomWebApi
 {
   public List<Order> orders = new List<Order>{
     new Order{ Id = 1, Amount = 10 },
@@ -49,6 +51,7 @@ public class OrdersController : Custom.Hybrid.ApiTyped // see https://r.2sxc.org
 public class Order {
   public int Id;
   public int Amount;
+}
 }
 
 // The next line is for 2sxc-internal quality checks, you can ignore this

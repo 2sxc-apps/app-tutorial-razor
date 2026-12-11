@@ -7,30 +7,20 @@ using Microsoft.AspNetCore.Mvc;           // .net core [HttpGet] / [HttpPost] et
 using System.Web.Http;                    // .net 4.5 [AllowAnonymous] / [HttpGet]
 using DotNetNuke.Web.Api;                 // [DnnModuleAuthorize] & [ValidateAntiForgeryToken]
 #endif
-using System.Linq;        // this enables .Select(x => ...)
-using System.Collections.Generic;          // To use the Dictionary
 
-[AllowAnonymous]                          // all commands can be accessed without a login
-public class FormulasController : Custom.Hybrid.ApiTyped // see https://r.2sxc.org/CustomWebApi
+namespace AppCode.Api
 {
-  [HttpGet]                               // [HttpGet] says we're listening to GET requests
-  public object OptionsFromBackend()
-  {
-    var results = new Dictionary<string, string>() {
-      { "first", "First option from WebApi" },
-      { "second", "Second option from WebApi"},
-      { "third", "3rd option" }
-    };
-    return results;
-  }
+[AllowAnonymous]                          // all commands can be accessed without a login
+[ValidateAntiForgeryToken]                // protects API from users not on your site (CSRF protection)
+public class VerifiedController : ControllerBase // see https://r.2sxc.org/CustomWebApi
+{
 
-  // Note: Persons just copied from Books Controller to test functionality
   [HttpGet]                               // [HttpGet] says we're listening to GET requests
-  public object Persons()
+  public string Hello()
   {
-    return AsItems(App.Data.GetStream("Persons"))
-      .ToDictionary(x => x.Id.ToString(), p => p.String("FirstName") + " " + p.String("LastName"));
+    return "Hello from the controller with ValidateAntiForgeryToken in /api";
   }
+}
 }
 
 // The next line is for 2sxc-internal quality checks, you can ignore this

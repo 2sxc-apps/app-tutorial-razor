@@ -7,17 +7,22 @@ using Microsoft.AspNetCore.Mvc;           // .net core [HttpGet] / [HttpPost] et
 using System.Web.Http;                    // .net 4.5 [AllowAnonymous] / [HttpGet]
 using DotNetNuke.Web.Api;                 // [DnnModuleAuthorize] & [ValidateAntiForgeryToken]
 #endif
+using AppCode.Helpers;
 
+namespace AppCode.Api
+{
 [AllowAnonymous]                          // all commands can be accessed without a login
 [ValidateAntiForgeryToken]                // protects API from users not on your site (CSRF protection)
-public class VerifiedController : Custom.Hybrid.ApiTyped // see https://r.2sxc.org/CustomWebApi
+public class SharedCodeController : ControllerBase // see https://r.2sxc.org/CustomWebApi
 {
-
-  [HttpGet]                               // [HttpGet] says we're listening to GET requests
+  [HttpGet]
+  [AllowAnonymous]
   public string Hello()
   {
-    return "Hello from the controller with ValidateAntiForgeryToken in /api";
+    var shared = GetService<QrHelper>();
+    return shared.SayHello();
   }
+}
 }
 
 // The next line is for 2sxc-internal quality checks, you can ignore this

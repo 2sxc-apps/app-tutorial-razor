@@ -11,9 +11,11 @@ using System.Linq;        // this enables .Select(x => ...)
 using ToSic.Sxc.WebApi;   // For the [JsonFormatter] (see below)
 using ToSic.Eav.DataFormats.EavLight; // For Auto-Conversion (see below)
 
+namespace AppCode.Api
+{
 [AllowAnonymous]                          // all commands can be accessed without a login
 [ValidateAntiForgeryToken]                // protects API from users not on your site (CSRF protection)
-public class BooksController : Custom.Hybrid.ApiTyped // see https://r.2sxc.org/CustomWebApi
+public class BooksController : ControllerBase // see https://r.2sxc.org/CustomWebApi
 {
   [HttpGet]                               // [HttpGet] says we're listening to GET requests
   public object Persons()
@@ -58,6 +60,7 @@ public class BooksController : Custom.Hybrid.ApiTyped // see https://r.2sxc.org/
           .Select(a => a.Title)
       });
   }
+}
 }
 
 // The next line is for 2sxc-internal quality checks, you can ignore this
