@@ -7,5 +7,6 @@
  @Kit.Image.Picture(jellyfishUrl, imgAlt: "This is the ALT text", imgClass: "dummy-class")
 @{/*!*/
   var previewTag = Kit.Image.Img(jellyfishUrl, imgAlt: "This is the ALT text", imgClass: "dummy-class");
-  MyModel.Code("Tutorial").SetTabContents("html-img:" + previewTag);
+  @using AppCode.TutorialSystem.Sections
+  MyModel.Get<TutorialSectionEngine>().SetTabContents("html-img:" + previewTag);
 /*!*/}

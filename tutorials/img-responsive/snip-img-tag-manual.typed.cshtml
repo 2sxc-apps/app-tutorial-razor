@@ -9,5 +9,6 @@
  <img loading="lazy" src="@imgFullControl.Src" srcset="@imgFullControl.SrcSet" title="Hover to see this">
 @{/*!*/
   var imgTag = Kit.HtmlTags.Img().Src(imgFullControl.Src).Srcset(imgFullControl.SrcSet).Title("Hover to see this");
-  MyModel.Code("Tutorial").SetTabContents("html-img:" + imgTag);
+  @using AppCode.TutorialSystem.Sections
+  MyModel.Get<TutorialSectionEngine>().SetTabContents("html-img:" + imgTag);
 /*!*/}

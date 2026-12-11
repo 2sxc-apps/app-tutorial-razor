@@ -8,5 +8,6 @@
 @Kit.Image.Img(tomatoPicUrl, settings: flatSettings, imgAlt: "SEO Text", imgClass: "border border-primary")
 @{/*!*/
   var previewTag = Kit.Image.Img(tomatoPicUrl, settings: flatSettings, imgAlt: "SEO Text", imgClass: "border border-primary");
-  MyModel.Code("Tutorial").SetTabContents("html-img:" + previewTag);
+  @using AppCode.TutorialSystem.Sections
+  MyModel.Get<TutorialSectionEngine>().SetTabContents("html-img:" + previewTag);
 /*!*/}

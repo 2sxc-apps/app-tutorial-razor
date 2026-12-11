@@ -20,7 +20,8 @@
   </div>
 </div>
 @{/*!*/
-  MyModel.Code("Tutorial").SetTabContents(
+  @using AppCode.TutorialSystem.Sections
+  MyModel.Get<TutorialSectionEngine>().SetTabContents(
     "html-img:" + Kit.Image.Picture(Content.Field("Image")),
     "html-img:" + Kit.Image.Picture(Content.Field("Image"), recipe: customRecipe)
     );

@@ -12,5 +12,6 @@
   picControlled = Kit.Image.Picture(imgPath + "/jellyfish-2000.jpg");
   var previewString = "<picture> " + picControlled.Sources.ToString() + " " +
   picControlled.Img.Id("some-id").Style("width: 75%").Title("Mouseover this!").ToString() + "</picture>";
-  MyModel.Code("Tutorial").SetTabContents("html-img:" + previewString);
+  @using AppCode.TutorialSystem.Sections
+  MyModel.Get<TutorialSectionEngine>().SetTabContents("html-img:" + previewString);
 /*!*/}

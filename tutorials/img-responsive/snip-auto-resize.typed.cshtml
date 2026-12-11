@@ -7,5 +7,6 @@
 @Kit.Image.Img(tomatoPicUrl)
 @{/*!*/
   var previewTag = Kit.Image.Img(tomatoPicUrl);
-  MyModel.Code("Tutorial").SetTabContents("html-img:" + previewTag);
+  @using AppCode.TutorialSystem.Sections
+  MyModel.Get<TutorialSectionEngine>().SetTabContents("html-img:" + previewTag);
 /*!*/}

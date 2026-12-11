@@ -13,5 +13,6 @@
 @imgControlled
 @{/*!*/
   var previewTag = imgControlled;
-  MyModel.Code("Tutorial").SetTabContents("html-img:" + previewTag);
+  @using AppCode.TutorialSystem.Sections
+  MyModel.Get<TutorialSectionEngine>().SetTabContents("html-img:" + previewTag);
 /*!*/}

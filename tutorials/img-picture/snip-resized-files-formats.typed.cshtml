@@ -7,5 +7,6 @@
 @Kit.Image.Picture(jellyfishUrl)
 @{/*!*/
   var previewTag = Kit.Image.Img(jellyfishUrl);
-  MyModel.Code("Tutorial").SetTabContents("html-img:" + previewTag);
+  @using AppCode.TutorialSystem.Sections
+  MyModel.Get<TutorialSectionEngine>().SetTabContents("html-img:" + previewTag);
 /*!*/}

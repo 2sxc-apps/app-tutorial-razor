@@ -16,5 +16,6 @@
   foreach (var st in picFullControl.Sources) { previewString += st.ToString(); }
   previewString += "<img loading='lazy' src='" + picFullControl.Src + "' style='width: 50%' class='border border-primary'>";
   previewString += "</picture>";
-  MyModel.Code("Tutorial").SetTabContents("html-img:" + previewString);
+  @using AppCode.TutorialSystem.Sections
+  MyModel.Get<TutorialSectionEngine>().SetTabContents("html-img:" + previewString);
 /*!*/}

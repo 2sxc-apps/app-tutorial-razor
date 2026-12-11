@@ -15,7 +15,8 @@
   </div>
 </div>
 @{/*!*/
-  MyModel.Code("Tutorial").SetTabContents(
+  @using AppCode.TutorialSystem.Sections
+  MyModel.Get<TutorialSectionEngine>().SetTabContents(
     "html-img:" + Kit.Image.Picture(Content.Field("Image"), factor: 0.5),
     "html-img:" + Kit.Image.Picture(Content.Field("Image"), factor: 5)
   );

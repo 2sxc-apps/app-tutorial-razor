@@ -19,5 +19,6 @@
 </div>
 @{/*!*/
   var resultHtml = Kit.Image.Picture(Content.Field("Image"), imgAltFallback: optimalAltText);
-  MyModel.Code("Tutorial").SetTabContents("html-img:" + resultHtml);
+  @using AppCode.TutorialSystem.Sections
+  MyModel.Get<TutorialSectionEngine>().SetTabContents("html-img:" + resultHtml);
 /*!*/}
