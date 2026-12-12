@@ -43,7 +43,8 @@ Please follow the [guide](https://docs.2sxc.org/abyss/contribute/tutorials/index
 
 1. 2dm: update c# project App-Extension
 1. 2dm: Remove all references to `GetCode` in the instructions
-
+1. 2dm: Remove `IntroMoreDyn` from the models
+1. 2dm: Remove variant `Dyn` from the accordion code
 
 ### 2026-12-11
 

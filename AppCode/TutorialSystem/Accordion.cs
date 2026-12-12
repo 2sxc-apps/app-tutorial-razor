@@ -31,9 +31,9 @@ namespace AppCode.TutorialSystem
 
     public string VariantFieldSuffix => Variant == VariantTyped
       ? "Typed" 
-      : Variant == VariantStrong
-        ? "Strong"
-        : "Dyn";
+      : // Variant == VariantStrong
+        /* ? */ "Strong";
+        // : "Dyn";
 
     public string Variant => MyPage.Parameters[VariantUrlParameter] ?? VariantTyped;
 
