@@ -13,7 +13,6 @@ namespace AppCode.Data
 
 // Generator:   CSharpTypedDataModelsGenerator
 // App/Edition: Tutorial-Razor/
-// User:        2sic Web-Developer
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 using ToSic.Sxc.Adam;

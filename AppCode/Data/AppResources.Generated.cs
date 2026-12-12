@@ -13,7 +13,6 @@ namespace AppCode.Data
 
 // Generator:   CSharpTypedDataModelsGenerator
 // App/Edition: Tutorial-Razor/
-// User:        2sic Web-Developer
 namespace AppCode.Data
 {
   // This is a generated class for AppResources (scope: System.App)
