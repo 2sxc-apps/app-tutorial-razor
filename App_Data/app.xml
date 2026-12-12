@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<SexyContent FileVersion="07.00.00" MinimumRequiredVersion="07.04.02" ModuleVersion="22.04.00" ExportDate="2026-12-11T08:56:18.0114056+01:00">
+<SexyContent FileVersion="07.00.00" MinimumRequiredVersion="07.04.02" ModuleVersion="22.04.00" ExportDate="2026-12-12T23:09:54.7450156+01:00">
   <Header>
     <App Guid="efe3b9cf-1382-40b3-bee2-34becb5351bc" />
     <Language Default="en-us" />
@@ -5243,7 +5243,7 @@
             </Value>
           </Entity>
           <Entity TargetType="2" AssignmentObjectType="EAV Field Properties" AttributeSetStaticName="@string-dropdown" AttributeSetName="@string-dropdown" EntityGUID="798f9c8f-6722-4180-9c1f-7f50466a873b" Json="True" KeyNumber="5935">
-            <Value Key="DropdownValues" Value=":Default - typed,dyn&#xA;typed&#xA;strong,typed,dyn&#xA;strong,typed" Type="String">
+            <Value Key="DropdownValues" Value=":Default - typed,dyn&#xA;typed&#xA;strong,typed,dyn&#xA;typed,dyn,pre12&#xA;strong,typed,dyn,pre12&#xA;strong,typed" Type="String">
               <Dimension DimensionID="141" ReadOnly="false" />
             </Value>
             <Value Key="DropdownValuesFormat" Value="value-label" Type="String">
@@ -16278,7 +16278,7 @@
       <Value Key="Intro" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;Every view/template receives prepared data, either entered by the user on this page, or provided through a query. It can contain many items - so to get the list, use &lt;code&gt;AsList(Data)&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;If a view has many items assigned (called a list) these should be retrieved from&amp;nbsp;&lt;code&gt;Data&lt;/code&gt;&amp;nbsp;- if you don't specify a stream, it's treated as&amp;nbsp;&lt;code&gt;Data[&quot;Default&quot;]&lt;/code&gt;. You will usually want to convert it to a dynamic list using&amp;nbsp;&lt;code&gt;AsList(...)&lt;/code&gt;. This example also uses&amp;nbsp;&lt;code&gt;Text.Has(...)&lt;/code&gt;&amp;nbsp;to only show a picture if it really has a mugshot.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreStrong" Value="" Type="String">
@@ -16297,6 +16297,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -19405,7 +19411,10 @@
       <Value Key="Intro" Value="&lt;p&gt;With the &lt;code&gt;ICmsContext&lt;/code&gt; object you can get general information about the current platform.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;On the older &lt;code&gt;Razor14&lt;/code&gt; or &lt;code&gt;Razor12&lt;/code&gt; it's on &lt;code&gt;CmsContext.Platform&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="&lt;p&gt;On the new &lt;code&gt;RazorTyped&lt;/code&gt;&amp;nbsp;it's on &lt;code&gt;MyContext.Platform&lt;/code&gt;.&lt;/p&gt;" Type="String">
@@ -19421,6 +19430,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -19467,13 +19482,16 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="InDepthImages" Value="" Type="Hyperlink" />
-      <Value Key="Intro" Value="&lt;p&gt;With this object you can get general information about the culture.&lt;/p&gt;" Type="String">
+      <Value Key="Intro" Value="&lt;p&gt;With this object you can get general information about the culture.&lt;/p&gt;&#xA;&lt;p&gt;On the new &lt;code&gt;RazorTyped&lt;/code&gt;&amp;nbsp;it's on &lt;code&gt;MyContext.Culture&lt;/code&gt;.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;On the new &lt;code&gt;RazorTyped&lt;/code&gt;&amp;nbsp;it's on &lt;code&gt;CmsContext.Culture&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreTyped" Value="&lt;p&gt;On the new &lt;code&gt;RazorTyped&lt;/code&gt;&amp;nbsp;it's on &lt;code&gt;MyContext.Culture&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Note" Value="" Type="String">
@@ -19486,6 +19504,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -19535,7 +19559,10 @@
       <Value Key="Intro" Value="&lt;p&gt;With this object you can get general informtion about the current site.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;On the older &lt;code&gt;Razor14&lt;/code&gt; or &lt;code&gt;Razor12&lt;/code&gt; it's on &lt;code&gt;CmsContext.Site&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="&lt;p&gt;On the new &lt;code&gt;RazorPro&lt;/code&gt; it's on &lt;code&gt;MyContext.Site&lt;/code&gt;.&lt;/p&gt;" Type="String">
@@ -19551,6 +19578,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -19574,13 +19607,16 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="InDepthImages" Value="" Type="Hyperlink" />
-      <Value Key="Intro" Value="&lt;p&gt;Get information about the page which is the contxt for the currently running code.&lt;/p&gt;" Type="String">
+      <Value Key="Intro" Value="&lt;p&gt;Get information about the page which is the contxt for the currently running code.&amp;nbsp;&lt;/p&gt;&#xA;&lt;p&gt;On the new &lt;code&gt;RazorTyped&lt;/code&gt;&amp;nbsp;it's on &lt;code&gt;MyPage&lt;/code&gt; or on &lt;code&gt;MyContext.Page&lt;/code&gt;.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;On the older &lt;code&gt;Razor14&lt;/code&gt; or &lt;code&gt;Razor12&lt;/code&gt; it's on &lt;code&gt;CmsContext.Page&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreTyped" Value="&lt;p&gt;On the new &lt;code&gt;RazorTyped&lt;/code&gt;&amp;nbsp;it's on &lt;code&gt;MyPage&lt;/code&gt; or on &lt;code&gt;MyContext.Page&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Note" Value="" Type="String">
@@ -19593,6 +19629,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -19616,13 +19658,16 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="InDepthImages" Value="" Type="Hyperlink" />
-      <Value Key="Intro" Value="&lt;p&gt;Get information about the module context the code is running in.&lt;/p&gt;" Type="String">
+      <Value Key="Intro" Value="&lt;p&gt;Get information about the module context the code is running in.&amp;nbsp;&lt;/p&gt;&#xA;&lt;p&gt;On the new &lt;code&gt;RazorTyped&lt;/code&gt;&amp;nbsp;it's on &lt;code&gt;MyContext.Module&lt;/code&gt;.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;On the older &lt;code&gt;Razor14&lt;/code&gt; or &lt;code&gt;Razor12&lt;/code&gt; it's on &lt;code&gt;CmsContext.Module&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreTyped" Value="&lt;p&gt;On the new &lt;code&gt;RazorTyped&lt;/code&gt;&amp;nbsp;it's on &lt;code&gt;MyContext.Module&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Note" Value="" Type="String">
@@ -19635,6 +19680,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -19684,7 +19735,10 @@
       <Value Key="Intro" Value="&lt;p&gt;Get information about the user which is currently used by the code.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;On the older &lt;code&gt;Razor14&lt;/code&gt; or &lt;code&gt;Razor12&lt;/code&gt; it's on &lt;code&gt;CmsContext.User&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="&lt;p&gt;On the new &lt;code&gt;RazorTyped&lt;/code&gt;&amp;nbsp;it's on &lt;code&gt;MyUser&lt;/code&gt; or on &lt;code&gt;MyContext.User&lt;/code&gt;.&lt;/p&gt;" Type="String">
@@ -19700,6 +19754,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -19726,7 +19786,10 @@
       <Value Key="Intro" Value="&lt;p&gt;Get information about the view context.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;On the older &lt;code&gt;Razor14&lt;/code&gt; or &lt;code&gt;Razor12&lt;/code&gt; it's on &lt;code&gt;CmsContext.View&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="&lt;p&gt;On the new &lt;code&gt;RazorTyped&lt;/code&gt;&amp;nbsp;it's on &lt;code&gt;MyView&lt;/code&gt; or on &lt;code&gt;MyContext.View&lt;/code&gt;.&lt;/p&gt;" Type="String">
@@ -19742,6 +19805,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -20733,16 +20802,16 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="InDepthImages" Value="" Type="Hyperlink" />
-      <Value Key="Intro" Value="" Type="String">
+      <Value Key="Intro" Value="&lt;p&gt;The example takes a cshtml file using &lt;code&gt;GetService&amp;lt;...&amp;gt;()&lt;/code&gt;and uses it as a central helpers library. The helper &lt;code&gt;PreviewWithLightbox&lt;/code&gt; will generate a thumbnail, include Fancybox3 (only the first time) and ensure you can click it for a full image.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;The example takes a cshtml file using &lt;code&gt;CreateInstance(...)&lt;/code&gt;and uses it as a central helpers library. The helper &lt;code&gt;PreviewWithLightbox&lt;/code&gt; will generate a thumbnail, include Fancybox3 (only the first time) and ensure you can click it for a full image.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreStrong" Value="&lt;p&gt;The example takes a cshtml file using &lt;code&gt;GetService&amp;lt;...&amp;gt;()&lt;/code&gt;and uses it as a central helpers library. The helper &lt;code&gt;PreviewWithLightbox&lt;/code&gt; will generate a thumbnail, include Fancybox3 (only the first time) and ensure you can click it for a full image.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreTyped" Value="&lt;p&gt;The example takes a cshtml file using &lt;code&gt;GetCode(...)&lt;/code&gt;and uses it as a central helpers library. The helper &lt;code&gt;PreviewWithLightbox&lt;/code&gt; will generate a thumbnail, include Fancybox3 (only the first time) and ensure you can click it for a full image.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Note" Value="" Type="String">
@@ -20755,6 +20824,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -20782,13 +20857,13 @@
       <Value Key="Intro" Value="&lt;p&gt;When you need a function in many places, it's best to put it into an own &lt;code&gt;cs&lt;/code&gt; file.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;The example takes a cshtml file with a &lt;code&gt;QrPath&lt;/code&gt; function returning the url to a qr-code. It then accesses it using &lt;code&gt;CreateInstance(...)&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreStrong" Value="&lt;p&gt;The example takes a cshtml file with a &lt;code&gt;QrPath&lt;/code&gt; function returning the url to a qr-code. It then accesses it using &lt;code&gt;GetService&amp;lt;...&amp;gt;()&lt;/code&gt;.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreTyped" Value="&lt;p&gt;The example takes a cshtml file with a &lt;code&gt;QrPath&lt;/code&gt; function returning the url to a qr-code. It then accesses it using &lt;code&gt;GetCode(...)&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreTyped" Value="&lt;p&gt;The example takes a cshtml file with a &lt;code&gt;QrPath&lt;/code&gt; function returning the url to a qr-code. It then accesses it using &lt;code&gt;GetService&amp;lt;...&amp;gt;()&lt;/code&gt;.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Note" Value="" Type="String">
@@ -20801,6 +20876,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -20856,20 +20937,53 @@
       <Value Key="HasVariants" Value="True" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Intro" Value="&lt;p&gt;Starting with 2sxc 10.01 &lt;code&gt;CreateInstance()&lt;/code&gt;&amp;nbsp;can also be used with .cs files, from both razor pages as well as WebApi controllers. This allows you to create shared code which can be used in Razor and WebApi controllers.&lt;/p&gt;&#xA;&lt;p&gt;Note that in 2sxc 16.05 we recommend you use &lt;code&gt;GetCode()&lt;/code&gt; instead.&lt;/p&gt;" Type="String">
+      <Value Key="Intro" Value="&lt;p&gt;Note that in 2sxc v18+ you should use&amp;nbsp;&lt;code&gt;GetService&amp;lt;T&amp;gt;()&lt;/code&gt; to create shared code which can be used in Razor and WebApi controllers.&lt;/p&gt;" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IsPage" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkEmphasis" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTeaser" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTitle" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="NameId" Value="code-reuse-advanced" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Note" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="OutputAndSourceDisplay" Value="split" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Sections" Value="bd3df373-4a15-469a-b0f3-4679b72c33d7,0f26ef9d-c98c-4f93-a5ca-815dcfcce3c8,cca19846-7da9-4019-8bf9-7e55168cf6f5" Type="Entity" />
+      <Value Key="ShareImage" Value="" Type="Hyperlink">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Reuse Code with .cs Files&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TitleForPicker" Value="code-reuse-advanced - Reuse Code with .cs Files" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Variants" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="XxxLogo" Value="" Type="Hyperlink">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -20908,10 +21022,14 @@
       <Value Key="InDepthExplanation" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Intro" Value="&lt;p&gt;The mechanism above also works in WebApi Controllers (if you have 2sxc 10.01+). Note that specifically in WebApi you can only use &lt;code&gt;GetCode(...)&lt;/code&gt; for &lt;code&gt;.cs&lt;/code&gt; files.&lt;/p&gt;" Type="String">
+      <Value Key="InDepthImages" Value="" Type="Hyperlink" />
+      <Value Key="Intro" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -20926,10 +21044,28 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Using shared libraries in WebApi Controllers&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="TutorialId" Value="code-reuse-advanced-webapi" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="TutorialType" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -25736,13 +25872,13 @@
       <Value Key="Intro" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;Here we'll give you a first taste of &lt;strong&gt;Custom Dynamic DataSources&lt;/strong&gt; - a new feature in 2sxc 15.&lt;/p&gt;&#xA;&lt;p&gt;This allows you to create DataSources directly in your App, without compiling to DLL or anything.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreStrong" Value="" Type="String">
+      <Value Key="IntroMoreStrong" Value="&lt;p&gt;Here we'll give you a first taste of &lt;strong&gt;Custom DataSources&lt;/strong&gt; - a new feature in 2sxc 16.&lt;/p&gt;&#xA;&lt;p&gt;This allows you to create DataSources directly in your App, without compiling to DLL or anything.&lt;/p&gt;&#xA;&lt;p&gt;The files are placed in the &lt;strong&gt;AppCode&lt;/strong&gt;, usually in the subfolder &lt;strong&gt;DataSources&lt;/strong&gt; and precompiled in the background to include in your razor and other code.&amp;nbsp;&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreTyped" Value="&lt;p&gt;Here we'll give you a first taste of &lt;strong&gt;Custom DataSources&lt;/strong&gt; - a new feature in 2sxc 16.&lt;/p&gt;&#xA;&lt;p&gt;This allows you to create DataSources directly in your App, without compiling to DLL or anything.&lt;/p&gt;&#xA;&lt;p&gt;The files are placed in the &lt;strong&gt;AppCode&lt;/strong&gt;, usually in the subfolder &lt;strong&gt;DataSources&lt;/strong&gt; and precompiled in the background to include in your razor and other code.&amp;nbsp;&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IsPage" Value="False" Type="Boolean">
@@ -26404,6 +26540,27 @@
       <Value Key="Intro" Value="&lt;p&gt;In this example, we'll assume your WebApi controller is called&amp;nbsp;&lt;code&gt;Basic&lt;/code&gt;&amp;nbsp;(so the file is called&amp;nbsp;&lt;code&gt;BasicController.cs&lt;/code&gt;&amp;nbsp;and has a class called&amp;nbsp;&lt;code&gt;BasicController&lt;/code&gt;). It's located in&amp;nbsp;&lt;code&gt;/api&lt;/code&gt;&amp;nbsp;which is the default location for WebApi controllers.&lt;br&gt;We'll show various usages both with the new&amp;nbsp;&lt;code&gt;webApi.fetchJson(...)&lt;/code&gt;&amp;nbsp;and&amp;nbsp;&lt;code&gt;webApi.fetch(...)&lt;/code&gt;&amp;nbsp;standard&amp;nbsp;&lt;code&gt;fetch&lt;/code&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;with the new&amp;nbsp;&lt;code&gt;webApi.fetchJson(...)&lt;/code&gt;&amp;nbsp;and&amp;nbsp;&lt;code&gt;webApi.fetch(...)&lt;/code&gt;&amp;nbsp;commands (new in v12.10)&lt;/li&gt;&#xA;&lt;li&gt;with the browser built in&amp;nbsp;&lt;code&gt;fetch&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;using jQuery (not recommended any more, because we believe jQuery is dying)&lt;/li&gt;&#xA;&lt;li&gt;another example calling the endpoint using a parameter to calculate something so you can see how to use url parameters.&lt;/li&gt;&#xA;&lt;/ol&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IsPage" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkEmphasis" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTeaser" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTitle" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="NameId" Value="webapi-basics" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -26414,6 +26571,9 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Sections" Value="6d3f82e6-abdc-48bb-b36e-6fa666d61b70,a6e8445a-ca02-4387-8a70-b8b2f50eb4e3,c0555024-45d8-4263-b643-e152b6dfeeda,0c8544f4-f15a-483d-a84e-57880609e6c2,aa70d5da-3cef-45d8-87c0-2be09a39132c" Type="Entity" />
+      <Value Key="ShareImage" Value="" Type="Hyperlink">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Very Basic WebAPI Samples&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -26421,6 +26581,9 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Variants" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="XxxLogo" Value="" Type="Hyperlink">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -26453,10 +26616,14 @@
       <Value Key="InDepthExplanation" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="InDepthImages" Value="" Type="Hyperlink" />
       <Value Key="Intro" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -26472,10 +26639,28 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Basic demo using .fetchJson(...)&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="TutorialId" Value="webapi-basics-fetchjson" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="TutorialType" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -26569,10 +26754,14 @@
       <Value Key="InDepthExplanation" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="InDepthImages" Value="" Type="Hyperlink" />
       <Value Key="Intro" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -26588,10 +26777,28 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Basic example using fetchRaw(...) API&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="TutorialId" Value="webapi-basics-fetchraw" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="TutorialType" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -26600,10 +26807,14 @@
       <Value Key="InDepthExplanation" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="InDepthImages" Value="" Type="Hyperlink" />
       <Value Key="Intro" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -26619,10 +26830,28 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Using standard JavaScript fetch(...)&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="TutorialId" Value="webapi-basics-fetch-manual" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="TutorialType" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -26631,10 +26860,14 @@
       <Value Key="InDepthExplanation" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="InDepthImages" Value="" Type="Hyperlink" />
       <Value Key="Intro" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -26650,10 +26883,28 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Fetch using old jQuery API (not recommended)&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="TutorialId" Value="webapi-basics-jquery" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="TutorialType" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -26662,10 +26913,14 @@
       <Value Key="InDepthExplanation" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="InDepthImages" Value="" Type="Hyperlink" />
       <Value Key="Intro" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -26681,10 +26936,28 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Add Parameters to a fetchJson(...) call&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="TutorialId" Value="webapi-basics-parameters" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="TutorialType" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -26698,6 +26971,27 @@
       <Value Key="Intro" Value="&lt;p&gt;In this example, we'll ensure that calls to your API only come from users who are visiting your website. This is to protect agains&amp;nbsp;&lt;a href=&quot;https://en.wikipedia.org/wiki/Cross-site_request_forgery&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;CSRF&lt;/a&gt;&amp;nbsp;attacks, where another website gets your users to interact with your API. That could be dangerous, because maybe your API has things only a logged in user should see - and without the CSRF protection, the other website could get access to that because the user is logged in.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IsPage" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkEmphasis" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTeaser" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTitle" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="NameId" Value="webapi-secure" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -26708,6 +27002,9 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Sections" Value="c9b78751-f874-4249-9af0-9cb0376b0e32" Type="Entity" />
+      <Value Key="ShareImage" Value="" Type="Hyperlink">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;More secure Basic WebApi Example&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -26717,16 +27014,23 @@
       <Value Key="Variants" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="XxxLogo" Value="" Type="Hyperlink">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
     </Entity>
     <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="38af8959-8662-4718-be05-4e5119d466a4" AttributeSetName="TutorialSnippet" EntityGUID="c9b78751-f874-4249-9af0-9cb0376b0e32">
       <Value Key="AddOns" Value="a1b09ae4-cca2-4832-920b-3f036a318628" Type="Entity" />
       <Value Key="InDepthExplanation" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="InDepthImages" Value="" Type="Hyperlink" />
       <Value Key="Intro" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -26742,10 +27046,28 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Example Secure WebApi&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="TutorialId" Value="webapi-secure-verified" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="TutorialType" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -26788,6 +27110,27 @@
       <Value Key="Intro" Value="&lt;p&gt;In this example, we'll assume your WebApi controller is called&amp;nbsp;&lt;code&gt;Orders&lt;/code&gt;&amp;nbsp;(so the file is called&amp;nbsp;&lt;code&gt;OrdersController.cs&lt;/code&gt;&amp;nbsp;and has a class called&amp;nbsp;&lt;code&gt;OrdersController&lt;/code&gt;). It's located in&amp;nbsp;&lt;code&gt;/api&lt;/code&gt;&amp;nbsp;which is the default location for WebApi controllers.&lt;br&gt;We'll show various usages of the http methods with the new&amp;nbsp;&lt;code&gt;webApi.fetch(...)&lt;/code&gt;&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IsPage" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkEmphasis" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTeaser" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTitle" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="NameId" Value="webapi-rest" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -26798,6 +27141,9 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Sections" Value="942f5b0e-d398-4831-badf-18d4c9106cc9,d5399e61-f76c-4736-a296-d09d64c9cdf8,361b5407-ce3a-432e-8746-a55a3d21556f,972c24d8-e761-4ae4-b18f-fe7e6f14716d" Type="Entity" />
+      <Value Key="ShareImage" Value="" Type="Hyperlink">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;REST APIs for Content using GET, POST, PUT, DELETE Verbs&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -26805,6 +27151,9 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Variants" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="XxxLogo" Value="" Type="Hyperlink">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -26818,6 +27167,9 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -26834,6 +27186,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -26864,6 +27222,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -26878,6 +27239,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -26908,6 +27275,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -26922,6 +27292,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -26952,6 +27328,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -26966,6 +27345,12 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -27035,42 +27420,14 @@
       <Value Key="InDepthExplanation" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="InDepthImages" Value="" Type="Hyperlink" />
       <Value Key="Intro" Value="&lt;p&gt;This will show you the headers which will probably be needed for a request.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreTyped" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Note" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Notes" Value="09311b0a-23a8-4083-9f36-55d54318bc2d" Type="Entity" />
-      <Value Key="OutputAndSourceDisplay" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="OutputWidth" Value="33" Type="Number">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="Title" Value="&lt;p&gt;Bare Metal Headers&lt;/p&gt;" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="TutorialId" Value="webapi-baremetal-headers" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-    </Entity>
-    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="38af8959-8662-4718-be05-4e5119d466a4" AttributeSetName="TutorialSnippet" EntityGUID="1e5264fa-f86d-4c4e-bdf2-1de01a966d25">
-      <Value Key="AddOns" Value="2ac32792-961f-4b79-9b7f-78eb04483bb0" Type="Entity" />
-      <Value Key="InDepthExplanation" Value="" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="InDepthImages" Value="" Type="Hyperlink" />
-      <Value Key="Intro" Value="&lt;p&gt;Resolve URLs to endpoints and similar.&lt;/p&gt;" Type="String">
-        <Dimension DimensionID="141" ReadOnly="false" />
-      </Value>
-      <Value Key="IntroMoreDyn" Value="" Type="String">
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
@@ -27087,6 +27444,65 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Title" Value="&lt;p&gt;Bare Metal Headers&lt;/p&gt;" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="TutorialId" Value="webapi-baremetal-headers" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="TutorialType" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+    </Entity>
+    <Entity TargetType="1" AssignmentObjectType="Default" AttributeSetStaticName="38af8959-8662-4718-be05-4e5119d466a4" AttributeSetName="TutorialSnippet" EntityGUID="1e5264fa-f86d-4c4e-bdf2-1de01a966d25">
+      <Value Key="AddOns" Value="2ac32792-961f-4b79-9b7f-78eb04483bb0" Type="Entity" />
+      <Value Key="InDepthExplanation" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="InDepthImages" Value="" Type="Hyperlink" />
+      <Value Key="Intro" Value="&lt;p&gt;Resolve URLs to endpoints and similar.&lt;/p&gt;" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Note" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Notes" Value="09311b0a-23a8-4083-9f36-55d54318bc2d" Type="Entity" />
+      <Value Key="OutputAndSourceDisplay" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="OutputWidth" Value="33" Type="Number">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Tabs" Value="" Type="String">
@@ -27115,6 +27531,27 @@
       <Value Key="Intro" Value="&lt;p&gt;In some cases you want to have more control over the API calls, but still need 2sxc to help you get the right headers and urls. This is what we call the&amp;nbsp;&lt;strong&gt;Bare Metal WebApi&lt;/strong&gt;&amp;nbsp;since it gives you the stuff so you can do the work yourself.&lt;/p&gt;&#xA;&lt;p&gt;As with everything, you usually need to get the module&amp;nbsp;&lt;code&gt;sxc&lt;/code&gt;&amp;nbsp;controller first, so that the values you get match your app and use case. In these examples, we're using the current HTML-node to find the&amp;nbsp;&lt;code&gt;sxc&lt;/code&gt;&amp;nbsp;controller, but there are other ways as well if you prefer working the the Module Id.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreTyped" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IsPage" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkEmphasis" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTeaser" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="LinkTitle" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="NameId" Value="webapi-baremetal" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -27125,6 +27562,9 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Sections" Value="8a533af7-7958-422b-9898-228ae8b5151d,1e5264fa-f86d-4c4e-bdf2-1de01a966d25" Type="Entity" />
+      <Value Key="ShareImage" Value="" Type="Hyperlink">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Bare Metal WebAPI Commands&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -27132,6 +27572,9 @@
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Variants" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="XxxLogo" Value="" Type="Hyperlink">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -27299,7 +27742,7 @@
       <Value Key="TitleForPicker" Value="ui-toolbars-default - Basic Toolbars Without Special Configuration" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="typed,dyn" Type="String">
+      <Value Key="Variants" Value="typed,dyn,pre12" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -27475,7 +27918,7 @@
       <Value Key="TitleForPicker" Value="ui-toolbars-advanced-js - Use cms.run() to call Toolbar Commands from JS-Events" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="dyn" Type="String">
+      <Value Key="Variants" Value="dyn,pre12" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
     </Entity>
@@ -32573,7 +33016,7 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Tabs" Value="file:../../AppCode/Api/BasicController.cs" Type="String">
+      <Value Key="Tabs" Value="file:../../api/BasicController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Title" Value="&lt;p&gt;Get Data for a Field from a Web API&lt;/p&gt;" Type="String">
@@ -32611,7 +33054,7 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Tabs" Value="file:../../AppCode/Api/FormulasController.cs" Type="String">
+      <Value Key="Tabs" Value="file:../../api/FormulasController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Title" Value="&lt;p&gt;Get dropdown options from WebAPI&lt;/p&gt;" Type="String">
@@ -32649,7 +33092,7 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Tabs" Value="file:../../AppCode/Api/FormulasController.cs" Type="String">
+      <Value Key="Tabs" Value="file:../../api/FormulasController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Title" Value="&lt;p&gt;Get dropdown options from WebAPI accessing App.Data&lt;/p&gt;" Type="String">
@@ -33129,16 +33572,16 @@
       <Value Key="HasVariants" Value="True" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Intro" Value="" Type="String">
+      <Value Key="Intro" Value="&lt;p&gt;The easiest data to access comes from the current environment - like from the App or from DNN itself. The following example gets&amp;nbsp;&lt;code&gt;Persons&lt;/code&gt;&amp;nbsp;data from the&amp;nbsp;&lt;code&gt;App.Data.GetAll&amp;lt;Persons&amp;gt;()&lt;/code&gt; and just loops through them. You could also use &lt;code&gt;App.Data.GetStream(&quot;Persons&quot;)&lt;/code&gt; but then it's just Entities, not strongly typed objects.&lt;/p&gt;&#xA;&lt;p&gt;This is similar to the example in the &lt;a href=&quot;/tutorial-razor/Home/content/page&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;content&lt;/a&gt;&amp;nbsp;tutorial, except that the data comes from the&amp;nbsp;&lt;code&gt;App.Data&lt;/code&gt;&amp;nbsp;instead of the current&amp;nbsp;&lt;em&gt;instance&lt;/em&gt;&amp;nbsp;&lt;code&gt;Data&lt;/code&gt;.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;The easiest data to access comes from the current environment - like from the App or from DNN itself. The following example gets&amp;nbsp;&lt;code&gt;Persons&lt;/code&gt;&amp;nbsp;data from the&amp;nbsp;&lt;code&gt;App.Data.GetStream(&quot;Persons&quot;)&lt;/code&gt;&amp;nbsp;and just loops through them. This is similar to the example in the&amp;nbsp;&lt;a href=&quot;/tutorial-razor/Home/content/page&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;content&lt;/a&gt;&amp;nbsp;tutorial, except that the data comes from the&amp;nbsp;&lt;code&gt;App.Data&lt;/code&gt;&amp;nbsp;instead of the current&amp;nbsp;&lt;em&gt;instance&lt;/em&gt;&amp;nbsp;&lt;code&gt;Data&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreStrong" Value="&lt;p&gt;The easiest data to access comes from the current environment - like from the App or from DNN itself. The following example gets&amp;nbsp;&lt;code&gt;Persons&lt;/code&gt;&amp;nbsp;data from the&amp;nbsp;&lt;code&gt;App.Data.GetAll&amp;lt;Persons&amp;gt;()&lt;/code&gt;&amp;nbsp;and just loops through them. This is similar to the example in the&amp;nbsp;&lt;a href=&quot;/tutorial-razor/Home/content/page&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;content&lt;/a&gt;&amp;nbsp;tutorial, except that the data comes from the&amp;nbsp;&lt;code&gt;App.Data&lt;/code&gt;&amp;nbsp;instead of the current&amp;nbsp;&lt;em&gt;instance&lt;/em&gt;&amp;nbsp;&lt;code&gt;Data&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreTyped" Value="&lt;p&gt;The easiest data to access comes from the current environment - like from the App or from DNN itself. The following example gets&amp;nbsp;&lt;code&gt;Persons&lt;/code&gt;&amp;nbsp;data from the&amp;nbsp;&lt;code&gt;App.Data.GetStream(&quot;Persons&quot;)&lt;/code&gt;&amp;nbsp;and just loops through them. This is similar to the example in the&amp;nbsp;&lt;a href=&quot;/tutorial-razor/Home/content/page&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;content&lt;/a&gt;&amp;nbsp;tutorial, except that the data comes from the&amp;nbsp;&lt;code&gt;App.Data&lt;/code&gt;&amp;nbsp;instead of the current&amp;nbsp;&lt;em&gt;instance&lt;/em&gt;&amp;nbsp;&lt;code&gt;Data&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IsPage" Value="True" Type="Boolean">
@@ -33358,10 +33801,14 @@
       <Value Key="InDepthExplanation" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="InDepthImages" Value="" Type="Hyperlink" />
       <Value Key="Intro" Value="&lt;p&gt;In some cases it's just simple to provide different&amp;nbsp;&lt;code&gt;cshtml&lt;/code&gt;&amp;nbsp;files for each platform.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;Using&amp;nbsp;&lt;code&gt;CmsContext.Platform.Name&lt;/code&gt;&amp;nbsp;you can switch between files using CmsContext.Platform.Name. Here's a simple example.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreTyped" Value="&lt;p&gt;Using&amp;nbsp;&lt;code&gt;MyContext.Platform.Name&lt;/code&gt;&amp;nbsp;you can switch between files using CmsContext.Platform.Name. Here's a simple example.&lt;/p&gt;" Type="String">
@@ -33376,7 +33823,22 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Platform Specific Sub-Razor-Files&lt;/p&gt;" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TutorialId" Value="hybrid-basics-switch-files" Type="String">
@@ -33661,6 +34123,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -33715,6 +34180,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -33727,7 +34195,22 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;App Data Person&lt;/p&gt;" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TutorialId" Value="webapi-appdata-persons-custom" Type="String">
@@ -33749,6 +34232,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -33761,7 +34247,22 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Books default&lt;/p&gt;" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TutorialId" Value="webapi-appdata-books-custom" Type="String">
@@ -33782,6 +34283,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -33794,7 +34298,22 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Person default&lt;/p&gt;" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TutorialId" Value="webapi-appdata-persons-default" Type="String">
@@ -33816,6 +34335,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -33828,7 +34350,22 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Persons Preserve Casing&lt;/p&gt;" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TutorialId" Value="webapi-appdata-persons-preserve-casing" Type="String">
@@ -33850,6 +34387,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -33862,7 +34402,22 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;App Query WebApi Examples&lt;/p&gt;" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TutorialId" Value="webapi-appdata-query-custom" Type="String">
@@ -33884,6 +34439,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -33896,7 +34454,22 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Hybrid (Dnn / Oqtane) WebApi Examples String&lt;/p&gt;" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TutorialId" Value="webapi-hybrid-strings" Type="String">
@@ -33918,6 +34491,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -33930,7 +34506,22 @@
       <Value Key="OutputWidth" Value="33" Type="Number">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="PageActivate" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldDisabled" Value="False" Type="Boolean">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="PageShieldUrlParameters" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="Tabs" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="Title" Value="&lt;p&gt;Hybrid (Dnn / Oqtane) WebApi Examples Permissions&lt;/p&gt;" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
+      <Value Key="ToolbarsForAnonymous" Value="False" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="TutorialId" Value="webapi-hybrid-permissions" Type="String">
@@ -35092,7 +35683,7 @@
       <Value Key="Intro" Value="&lt;p&gt;This is a quick CheatSheet to provide you with a reference to most APIs you'll use.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;This uses a base class of &lt;code&gt;@inherits Custom.Hybrid.Razor14&lt;/code&gt;&amp;nbsp;and would also apply to&amp;nbsp;&lt;code&gt;...Razor12&lt;/code&gt;. Most samples do not work for the new&amp;nbsp;&lt;code&gt;@inherits Custom.Hybrid.Razorpro&lt;/code&gt;&amp;nbsp;as that provides different objects and methods. that uses a different syntax.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreStrong" Value="" Type="String">
@@ -35244,16 +35835,16 @@
       <Value Key="HasVariants" Value="True" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Intro" Value="&lt;p&gt;The best way shared C# helpers:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;public functions returning strings, objects, ints etc.&lt;/li&gt;&#xA;&lt;li&gt;public functions returning html using RazorBlade&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;This is recommended in v12 and above as it works in Dnn ✅ and Oqtane ✅&lt;/p&gt;&#xA;&lt;p&gt;You share them by placing them into a separate CS file (just remember to mark them &lt;code&gt;public&lt;/code&gt;). This lets you put a bunch of tiny helpers into a helpers-library and use them from elsewhere.&lt;/p&gt;" Type="String">
+      <Value Key="Intro" Value="&lt;p&gt;The best way shared C# helpers:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;public functions returning strings, objects, ints etc.&lt;/li&gt;&#xA;&lt;li&gt;public functions returning html using RazorBlade&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;This is recommended in v12 and above as it works in Dnn ✅ and Oqtane ✅&lt;/p&gt;&#xA;&lt;p&gt;You share them by placing them into a separate CS file (just remember to mark them &lt;code&gt;public&lt;/code&gt;). This lets you put a bunch of tiny helpers into a helpers-library and use them from elsewhere.&lt;/p&gt;&#xA;&lt;p&gt;In strong-typed code we place these in the AppCode folder, and get them using the standard&amp;nbsp;&lt;code&gt;new MyHelper()&lt;/code&gt;. In scenarios where the helper needs to know the full context, use &lt;code&gt;GetService&amp;lt;MyHelper&amp;gt;()&lt;/code&gt; - see &lt;a href=&quot;https://docs.2sxc.org/api/dot-net/Custom.Hybrid.RazorTyped.html#Custom_Hybrid_RazorTyped_GetService__1&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;.&lt;/p&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;To achieve this, we use&amp;nbsp;&lt;code&gt;CreateInstance&lt;/code&gt; to get an object with these methods, and then use it.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreStrong" Value="&lt;p&gt;In strong-typed code we place these in the AppCode folder, and get them using the standard&amp;nbsp;&lt;code&gt;new MyHelper()&lt;/code&gt;. In scenarios where the helper needs to know the full context, use &lt;code&gt;GetService&amp;lt;MyHelper&amp;gt;()&lt;/code&gt;.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreTyped" Value="&lt;p&gt;To achieve this, we use&amp;nbsp;&lt;code&gt;GetCode&lt;/code&gt; to get an object with these methods, and then use it.&lt;/p&gt;" Type="String">
+      <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IsPage" Value="True" Type="Boolean">
@@ -35733,16 +36324,16 @@
       <Value Key="HasVariants" Value="False" Type="Boolean">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Intro" Value="&lt;p&gt;Learn how to leverage LINQ (Language Integrated Query) of C# to sort, filter, group content-items. This demo uses the following data in app:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Persons&lt;/strong&gt;&amp;nbsp;- various people who are used in the data. A person can also have one or many favorite books.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Books&lt;/strong&gt;&amp;nbsp;- books people wrote or contributed to. Books have authors and&lt;/li&gt;&#xA;&lt;/ul&gt;" Type="String">
+      <Value Key="Intro" Value="&lt;p&gt;Learn how to leverage LINQ (Language Integrated Query) of C# to sort, filter, group content-items. This demo uses the following data in app:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Persons&lt;/strong&gt;&amp;nbsp;- various people who are used in the data. A person can also have one or many favorite books.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Books&lt;/strong&gt;&amp;nbsp;- books people wrote or contributed to. Books have authors and&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2&gt;Some notes before we start&lt;/h2&gt;&#xA;&lt;p&gt;All our code uses some general stuff explained here:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;to enable LINQ commands we always need:&lt;br&gt;&lt;code&gt;@using System.Linq&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;most of the code starts by retrieving a list of&amp;nbsp;&lt;strong&gt;Books&lt;/strong&gt;&amp;nbsp;and&amp;nbsp;&lt;strong&gt;Authors&lt;/strong&gt;. This is done using:&lt;br&gt;&lt;code&gt;App.Data.GetStream(&quot;Books&quot;)&lt;/code&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;h2&gt;Some notes before we start&lt;/h2&gt;&#xA;&lt;p&gt;All our code uses some general stuff explained here:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;to enable LINQ commands we always need:&lt;br&gt;&lt;code&gt;@using System.Linq&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;most of the code starts by retrieving a list of&amp;nbsp;&lt;strong&gt;Books&lt;/strong&gt;&amp;nbsp;and&amp;nbsp;&lt;strong&gt;Authors&lt;/strong&gt;. This is done using:&lt;br&gt;&lt;code&gt;App.Data[&quot;Books&quot;]&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;Since we want to use&amp;nbsp;&lt;code&gt;dynamic&lt;/code&gt;&amp;nbsp;types (which lets us write things like&amp;nbsp;&lt;code&gt;book.Name&lt;/code&gt;, we usually wrap it with:&lt;br&gt;&lt;code&gt;AsList(App.Data[&quot;Books&quot;])&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;The compiler often can't guess object types we are using, we often need to cast lists to:&lt;br&gt;&lt;code&gt;IEnumerable&amp;lt;dynamic&amp;gt;&lt;/code&gt;&lt;br&gt;The easiest way is to just run it through&amp;nbsp;&lt;code&gt;AsList(original as object)&lt;/code&gt;.&lt;br&gt;The&amp;nbsp;&lt;code&gt;as object&lt;/code&gt;&amp;nbsp;part necessary because of limitations in Razor.&lt;/li&gt;&#xA;&lt;/ul&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IntroMoreStrong" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreTyped" Value="&lt;h2&gt;Some notes before we start&lt;/h2&gt;&#xA;&lt;p&gt;All our code uses some general stuff explained here:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;to enable LINQ commands we always need:&lt;br&gt;&lt;code&gt;@using System.Linq&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;most of the code starts by retrieving a list of&amp;nbsp;&lt;strong&gt;Books&lt;/strong&gt;&amp;nbsp;and&amp;nbsp;&lt;strong&gt;Authors&lt;/strong&gt;. This is done using:&lt;br&gt;&lt;code&gt;App.Data.GetStream(&quot;Books&quot;)&lt;/code&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;" Type="String">
+      <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IsPage" Value="True" Type="Boolean">
@@ -36293,6 +36884,9 @@
       <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
+      <Value Key="IntroMoreStrong" Value="" Type="String">
+        <Dimension DimensionID="141" ReadOnly="false" />
+      </Value>
       <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
@@ -36328,7 +36922,7 @@
       <Value Key="TitleForPicker" Value="ui-toolbars-page - 2sxc Toolbar Customization" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Variants" Value="" Type="String">
+      <Value Key="Variants" Value="typed" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="XxxLogo" Value="" Type="Hyperlink">
@@ -36915,13 +37509,13 @@
       <Value Key="Intro" Value="&lt;p&gt;This will show you how to place partial templates into separate files, and how to put functions you need in many places in separate files as well. It focuses on:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;code&gt;@Html.Partial(...)&lt;/code&gt; to render another page (older versions of 2sxc used &lt;code&gt;@RenderPage(...)&lt;/code&gt;) - see &lt;a href=&quot;https://docs.2sxc.org/net-code/dynamic-code/object-html.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;Func&amp;lt;dynamic, dynamic&amp;gt;&lt;/code&gt; micro-helpers are ideal for small sub-templates - see &lt;a href=&quot;https://docs.microsoft.com/en-us/aspnet/core/mvc/views/razor?view=aspnetcore-5.0#templated-razor-delegates&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreDyn" Value="&lt;p&gt;When Using other Razor or Code, you should also know:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;code&gt;DynamicModel&lt;/code&gt; is the object used in sub-pages to receive parameters from the caller - see &lt;a href=&quot;https://docs.2sxc.org/net-code/dynamic-code/object-dynamic-model.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;CreateInstance(...)&lt;/code&gt; to create objects from .cs files - see &lt;a href=&quot;https://docs.2sxc.org/net-code/dynamic-code/create-instance.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;" Type="String">
+      <Value Key="IntroMoreDyn" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreStrong" Value="&lt;p&gt;When Using other Razor or Code, you should also know:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;code&gt;Model&lt;/code&gt; is the &lt;strong&gt;typed &lt;/strong&gt;object used in sub-pages to receive parameters from the caller - see &lt;a href=&quot;https://docs.2sxc.org/net-code/api-typed-strong/razor-typed-models.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;MyModel&lt;/code&gt; is the&amp;nbsp;&lt;strong&gt;generic&lt;/strong&gt; object used in sub-pages to receive parameters from the caller - see &lt;a href=&quot;https://docs.2sxc.org/net-code/dynamic-code/object-dynamic-model.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;To get a helper, just use &lt;code&gt;new Helper(...)&lt;/code&gt; or &lt;code&gt;GetService&amp;lt;HelperType&amp;gt;()&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;GetCode(...)&lt;/code&gt; to create objects from .cs files sometimes still works, but is not recommended - see &lt;a href=&quot;https://docs.2sxc.org/net-code/dynamic-code/create-instance.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;" Type="String">
+      <Value Key="IntroMoreStrong" Value="&lt;p&gt;When Using other Razor or Code, you should also know:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;code&gt;Model&lt;/code&gt; is the &lt;strong&gt;typed &lt;/strong&gt;object used in sub-pages to receive parameters from the caller - see &lt;a href=&quot;https://docs.2sxc.org/net-code/api-typed-strong/razor-typed-models.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;MyModel&lt;/code&gt; is the&amp;nbsp;&lt;strong&gt;generic&lt;/strong&gt; object used in sub-pages to receive parameters from the caller - see &lt;a href=&quot;https://docs.2sxc.org/net-code/dynamic-code/object-dynamic-model.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;To get a helper, just use &lt;code&gt;new Helper(...)&lt;/code&gt; or &lt;code&gt;GetService&amp;lt;HelperType&amp;gt;()&lt;/code&gt; - see &lt;a href=&quot;https://docs.2sxc.org/api/dot-net/Custom.Hybrid.RazorTyped.html#Custom_Hybrid_RazorTyped_GetService__1&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="IntroMoreTyped" Value="&lt;p&gt;When Using other Razor or Code, you should also know:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;code&gt;MyModel&lt;/code&gt; is the object used in sub-pages to receive parameters from the caller - see &lt;a href=&quot;https://docs.2sxc.org/net-code/dynamic-code/object-dynamic-model.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;GetCode(...)&lt;/code&gt; to create objects from .cs files - see &lt;a href=&quot;https://docs.2sxc.org/net-code/dynamic-code/create-instance.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;" Type="String">
+      <Value Key="IntroMoreTyped" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="IsPage" Value="True" Type="Boolean">
@@ -43446,7 +44040,7 @@
       <Value Key="AddOnType" Value="file" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="FilePath" Value="AppCode/Api/SharedCodeController.cs" Type="String">
+      <Value Key="FilePath" Value="api/SharedCodeController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Notes" Value="" Type="String">
@@ -43461,7 +44055,7 @@
       <Value Key="TabTitleGeneration" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Title" Value="file: AppCode/Api/SharedCodeController.cs" Type="String">
+      <Value Key="Title" Value="file: api/SharedCodeController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Variants" Value="" Type="String">
@@ -44850,7 +45444,7 @@
       <Value Key="AddOnType" Value="file" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="FilePath" Value="AppCode/Api/AuthorsQueryController.cs" Type="String">
+      <Value Key="FilePath" Value="AppCode/Api/BooksController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Notes" Value="" Type="String">
@@ -44865,7 +45459,7 @@
       <Value Key="TabTitleGeneration" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Title" Value="file: AppCode/Api/AuthorsQueryController.cs" Type="String">
+      <Value Key="Title" Value="file: AppCode/Api/BooksController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Variants" Value="" Type="String">
@@ -44876,7 +45470,7 @@
       <Value Key="AddOnType" Value="file" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="FilePath" Value="AppCode/Api/HybridController.cs" Type="String">
+      <Value Key="FilePath" Value="AppCode/Api/BooksController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Notes" Value="" Type="String">
@@ -44891,7 +45485,7 @@
       <Value Key="TabTitleGeneration" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Title" Value="file: AppCode/Api/HybridController.cs" Type="String">
+      <Value Key="Title" Value="file: AppCode/Api/BooksController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Variants" Value="" Type="String">
@@ -44902,7 +45496,7 @@
       <Value Key="AddOnType" Value="file" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="FilePath" Value="AppCode/Api/HybridController.cs" Type="String">
+      <Value Key="FilePath" Value="AppCode/Api/BooksController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Notes" Value="" Type="String">
@@ -44917,7 +45511,7 @@
       <Value Key="TabTitleGeneration" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Title" Value="file: AppCode/Api/HybridController.cs" Type="String">
+      <Value Key="Title" Value="file: AppCode/Api/BooksController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Variants" Value="" Type="String">
@@ -45136,7 +45730,7 @@
       <Value Key="AddOnType" Value="file" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="FilePath" Value="AppCode/Api/FormulasController.cs" Type="String">
+      <Value Key="FilePath" Value="api/FormulasController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Notes" Value="" Type="String">
@@ -45151,7 +45745,7 @@
       <Value Key="TabTitleGeneration" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Title" Value="file: AppCode/Api/FormulasController.cs" Type="String">
+      <Value Key="Title" Value="file: api/FormulasController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Variants" Value="" Type="String">
@@ -45162,7 +45756,7 @@
       <Value Key="AddOnType" Value="file" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="FilePath" Value="AppCode/Api/FormulasController.cs" Type="String">
+      <Value Key="FilePath" Value="api/FormulasController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Notes" Value="" Type="String">
@@ -45177,7 +45771,7 @@
       <Value Key="TabTitleGeneration" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Title" Value="file: AppCode/Api/FormulasController.cs" Type="String">
+      <Value Key="Title" Value="file: api/FormulasController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Variants" Value="" Type="String">
@@ -45188,7 +45782,7 @@
       <Value Key="AddOnType" Value="file" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="FilePath" Value="AppCode/Api/BasicController.cs" Type="String">
+      <Value Key="FilePath" Value="api/BasicController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Notes" Value="" Type="String">
@@ -45203,7 +45797,7 @@
       <Value Key="TabTitleGeneration" Value="" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
-      <Value Key="Title" Value="file: AppCode/Api/BasicController.cs" Type="String">
+      <Value Key="Title" Value="file: api/BasicController.cs" Type="String">
         <Dimension DimensionID="141" ReadOnly="false" />
       </Value>
       <Value Key="Variants" Value="" Type="String">

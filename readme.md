@@ -42,6 +42,8 @@ Please follow the [guide](https://docs.2sxc.org/abyss/contribute/tutorials/index
 ### 2026-12-12
 
 1. 2dm: update c# project App-Extension
+1. 2dm: Remove all references to `GetCode` in the instructions
+
 
 ### 2026-12-11
 
