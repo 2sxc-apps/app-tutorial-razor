@@ -39,6 +39,10 @@ Please follow the [guide](https://docs.2sxc.org/abyss/contribute/tutorials/index
 
 ## History
 
+### 2026-12-12
+
+1. 2dm: update c# project App-Extension
+
 ### 2026-12-11
 
 1. 2rb: Remove the obsolete `pre12` tutorial variant after confirming that its 23 toolbar snippets had become duplicates of the `typed` snippets

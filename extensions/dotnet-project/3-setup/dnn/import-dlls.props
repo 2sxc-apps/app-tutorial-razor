@@ -1,4 +1,7 @@
 <Project>
+  <!-- *** Import DNN and standard .net Framework DLLs + some helper DLLs for Razor Intellisense *** -->
+
+  <!-- 1. Import DNN DLLs from the resolved PathBin -->
   <ItemGroup Condition="'$(PathBin)' != ''">
     <Reference Include="$(PathBin)\DotNetNuke.dll" Condition="Exists('$(PathBin)\DotNetNuke.dll')" />
     <Reference Include="$(PathBin)\DotNetNuke.*.dll" />
@@ -12,15 +15,17 @@
     <Reference Include="$(PathBin)\ToSic.Sxc.Dnn.Razor.dll" Condition="Exists('$(PathBin)\ToSic.Sxc.Dnn.Razor.dll')" />
   </ItemGroup>
 
+  <!-- 2. Import standard .NET references -->
   <ItemGroup>
     <Reference Include="System.Web" />
     <Reference Include="System.Net.Http" />
   </ItemGroup>
 
-  <!-- Legacy ASP.NET Core Razor packages are only needed for editor/design-time support. -->
+  <!-- 3. Legacy ASP.NET Core Razor packages are only needed for editor/design-time support. -->
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Razor.Runtime" Version="2.2.0" PrivateAssets="all" />
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Razor" Version="2.2.0" PrivateAssets="all" />
     <PackageReference Include="Microsoft.AspNetCore.Mvc.RazorPages" Version="2.2.0" PrivateAssets="all" />
   </ItemGroup>
+
 </Project>

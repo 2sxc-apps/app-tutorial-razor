@@ -1,5 +1,7 @@
 <Project>
-  <!-- DNN-only Razor design-time helpers required for legacy Razor IntelliSense -->
+  <!-- *** DNN-only Razor design-time helpers required for legacy Razor IntelliSense *** -->
+  
+  <!-- 1. DNN-only Razor design-time helpers required for legacy Razor IntelliSense -->
   <PropertyGroup>
     <_utilsFile>Microsoft.AspNetCore.Razor.Utilities.Shared.dll</_utilsFile>
     <_objPoolFile>Microsoft.Extensions.ObjectPool.dll</_objPoolFile>
@@ -10,7 +12,7 @@
     <_objPoolPath Condition="'$(_objPoolPath)' == '' And Exists('$(RazorToolsPath)\$(_objPoolFile)')">$(RazorToolsPath)\$(_objPoolFile)</_objPoolPath>
   </PropertyGroup>
 
-  <!-- DNN-only Razor design-time helpers required for legacy Razor IntelliSense -->
+  <!-- 2. DNN-only Razor design-time helpers required for legacy Razor IntelliSense -->
   <ItemGroup>
     <Reference Include="Microsoft.AspNetCore.Razor.Utilities.Shared" Condition="'$(_utilsPath)' != ''">
       <HintPath>$(_utilsPath)</HintPath>

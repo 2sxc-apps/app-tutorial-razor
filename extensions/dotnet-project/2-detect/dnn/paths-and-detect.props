@@ -1,11 +1,13 @@
 <Project>
+  <!-- *** Detect main DLL path within DNN. Checks if we are in the app-folder or in an edition subfolder. *** -->
+
   <!-- 1. Set defaults if not set from outside -->
   <PropertyGroup>
     <!-- Name of the DLL to check to verify DNN - could be set before to another value -->
     <DnnMainDll Condition="'$(DnnMainDll)' == ''">DotNetNuke.dll</DnnMainDll>
   </PropertyGroup>
 
-  <!-- Resolve the DNN marker path for both standard and edition-based app layouts. -->
+  <!-- 2. Resolve the DNN marker path for both standard and edition-based app layouts. -->
   <PropertyGroup>
 
     <!-- Path depths to check for the app -->

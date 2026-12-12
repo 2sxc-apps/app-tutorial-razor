@@ -1,4 +1,6 @@
 <Project>
+  <!-- *** Detect which CMS is being used (DNN or Oqtane) and resolve the relevant paths *** -->
+
   <!-- 1. Set defaults if not set from outside -->
   <PropertyGroup>
     <!-- The host type is 'auto', 'dnn', or 'oqtane' - will set to auto if not previously set -->
@@ -25,13 +27,16 @@
   </Target>
 
   <!-- 5. Set PathBin as CmsType is now either 'dnn' or 'oqtane' -->
+  <!-- 5.1 Check case 'dnn' -->
   <PropertyGroup Condition="'$(CmsType)' == 'dnn'">
     <PathBin >$(DnnBinPath)</PathBin>
   </PropertyGroup>
 
+  <!-- 5.2 Check case 'oqtane' -->
   <PropertyGroup Condition="'$(CmsType)' == 'oqtane'">
     <!-- Set PathBin - fallback to dev if not prod -->
     <PathBin Condition="'$(OqtaneIsProd)' == 'true'">$(OqtaneProdBinPath)</PathBin>
     <PathBin Condition="'$(PathBin)' == ''">$(OqtaneDevBinPath)</PathBin>
   </PropertyGroup>
+
 </Project>

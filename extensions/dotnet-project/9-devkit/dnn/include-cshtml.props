@@ -1,10 +1,10 @@
 <Project>
-  <!-- Common design-time settings and Razor inputs -->
+  <!-- *** Make sure Intellisense loads all the .cshtml files *** -->
+
   <ItemGroup>
     <AdditionalFiles Include="**\*.cshtml">
       <TargetPath>%(RecursiveDir)%(Filename)%(Extension)</TargetPath>
     </AdditionalFiles>
   </ItemGroup>
-
 
 </Project>

@@ -2,15 +2,26 @@
   "nameId": "516c270d-bcaf-4f69-96ae-55ebcad4d9d6",
   "name": "Dot-Net Project Helpers",
   "teaser": "Helper files to setup VS Code with IntelliSense",
-  "description": "<p>Contains various files to use with you .csproj file, to get proper intellisense in Visual Studio Code.&nbsp;</p>\n<h2>Instructions</h2>\n<ol>\n<li>Install the extension</li>\n<li>copy the files <code>app.sln</code> and <code>app.csproj</code> from the <code>templates</code> folder to your main app folder (or a specific edition-subfolder)</li>\n<li>restart VS Code</li>\n</ol>",
+  "description": "<p>Contains various files to use with you .csproj file, to get proper intellisense in Visual Studio Code.&nbsp;</p>\n<h2>Instructions</h2>\n<ol>\n<li>Install the extension</li>\n<li>copy the files <code>app.sln.template</code> and <code>app.csproj.template</code> from the <code>templates</code> folder to your main app folder (or a specific edition-subfolder) and remove the&nbsp;<code>.template</code> extension.</li>\n<li>restart VS Code</li>\n</ol>",
   "createdBy": "2sic",
   "copyright": "MIT 2026",
   "linkMain": "https://2sxc.org/en/apps/details/app/dotnet-project",
   "linkDocs": "https://go.2sxc.org/ext-csproj",
   "linkSource": "https://github.com/2sxc-apps/app-extension-dotnet-project",
   "linkDemo": "https://go.2sxc.org/vscode",
-  "version": "01.00.01",
-  "releases": [],
+  "version": "01.00.03",
+  "releases": [
+    {
+      "releaseNotes": "<ol>\n<li>Changed the &lt;RootNamespace&gt;&lt;/RootNamespace&gt; to be empty (previously was \"AppCode\"). This should remove same UI warnings in VSCode.</li>\n<li>Improve documentation of the imported files</li>\n</ol>",
+      "version": "01.00.02",
+      "isBreaking": false
+    },
+    {
+      "releaseNotes": "<p>Renamed the template files to be <span style=\"background-color: rgb(232, 232, 232);\">.template</span>&nbsp;as it was confusing the C# SDK.</p>",
+      "version": "02.00.03",
+      "isBreaking": false
+    }
+  ],
   "isInstalled": true,
   "editionsSupported": true,
   "sxcSupported": false,

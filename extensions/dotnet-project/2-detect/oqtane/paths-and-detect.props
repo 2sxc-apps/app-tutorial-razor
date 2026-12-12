@@ -1,4 +1,6 @@
 <Project>
+  <!-- *** Detect main DLL path within Oqtane. Checks if we are in the app-folder or in an edition subfolder. *** -->
+
   <!-- 1. Set defaults if not set from outside -->
   <PropertyGroup>
     <!-- Name of the DLL to check to verify Oqtane - could be set before to another value -->
@@ -6,7 +8,7 @@
     <OqtaneTargetFramework Condition="'$(OqtaneTargetFramework)' == ''">net10.0</OqtaneTargetFramework>
   </PropertyGroup>
 
-  <!-- Resolve the Oqtane marker paths for both standard and edition-based app layouts. -->
+  <!-- 2. Resolve the Oqtane marker paths for both standard and edition-based app layouts. -->
   <PropertyGroup>
 
     <!-- Path depths to check for the app -->
